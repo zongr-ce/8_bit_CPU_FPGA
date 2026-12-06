@@ -1,0 +1,11 @@
+cycles 200
+out 00
+out 07
+a 7
+b 38
+zf 1
+cf 1
+pc C
+halted 1
+seg 7F 7F 78
+end

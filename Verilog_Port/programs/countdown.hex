@@ -1,0 +1,17 @@
+// countdown.hex - assembled from countdown.asm
+55  // 0: start: LDI 5
+4F  // 1: STA count
+1F  // 2: loop: LDA count
+3E  // 3: SUB one
+4F  // 4: STA count
+E0  // 5: OUT
+78  // 6: JMZ done
+62  // 7: JMC loop
+F0  // 8: done: HLT
+00  // 9: (empty)
+00  // A: (empty)
+00  // B: (empty)
+00  // C: (empty)
+00  // D: (empty)
+01  // E: one: .byte 1
+00  // F: count: .byte 0

@@ -1,0 +1,17 @@
+// flags_quirk.hex - assembled from flags_quirk.asm
+1F  // 0: LDA x
+2E  // 1: ADD y
+68  // 2: JMC bad
+E0  // 3: OUT
+1F  // 4: LDA x
+2E  // 5: ADD y
+69  // 6: JMC good
+F0  // 7: HLT
+F0  // 8: bad: HLT
+57  // 9: good: LDI 7
+E0  // A: OUT
+F0  // B: HLT
+00  // C: (empty)
+00  // D: (empty)
+38  // E: y: .byte 56
+C8  // F: x: .byte 200

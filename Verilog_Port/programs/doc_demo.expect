@@ -1,0 +1,10 @@
+cycles 230
+out 14
+out 2B
+out 14
+out 2B
+halted 0
+ram E 17
+ram F 14
+seg 7F 19 30
+end

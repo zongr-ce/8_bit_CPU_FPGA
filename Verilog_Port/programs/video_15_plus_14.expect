@@ -1,0 +1,10 @@
+cycles 100
+out 1D
+a 1D
+b E
+zf 0
+cf 0
+pc 4
+halted 1
+seg 7F 24 10
+end

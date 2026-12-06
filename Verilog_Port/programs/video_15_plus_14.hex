@@ -1,0 +1,17 @@
+// video_15_plus_14.hex - assembled from video_15_plus_14.asm
+1F  // 0: LDA x
+2E  // 1: ADD y
+E0  // 2: OUT
+F0  // 3: HLT
+00  // 4: (empty)
+00  // 5: (empty)
+00  // 6: (empty)
+00  // 7: (empty)
+00  // 8: (empty)
+00  // 9: (empty)
+00  // A: (empty)
+00  // B: (empty)
+00  // C: (empty)
+00  // D: (empty)
+0E  // E: y: .byte 14
+0F  // F: x: .byte 15

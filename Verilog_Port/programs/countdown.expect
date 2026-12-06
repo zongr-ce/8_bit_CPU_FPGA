@@ -1,0 +1,16 @@
+cycles 400
+out 04
+out 03
+out 02
+out 01
+out 00
+a 0
+b 1
+zf 1
+cf 1
+pc 9
+halted 1
+ram E 01
+ram F 00
+seg 7F 7F 40
+end
