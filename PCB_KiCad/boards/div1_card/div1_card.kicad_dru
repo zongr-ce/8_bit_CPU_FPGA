@@ -1,0 +1,6 @@
+(version 1)
+# Every pad keeps at least one thermal spoke to the GND pour: through-hole pads
+# usually connect fully on the other layer, and every GND pad also has a routed track.
+(rule "gnd_one_spoke"
+  (condition "A.Type == 'Pad'")
+  (constraint min_resolved_spokes 1))

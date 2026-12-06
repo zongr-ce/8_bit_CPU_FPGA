@@ -1,0 +1,167 @@
+Board,References,Qty per board,Boards,Total qty,Part,Value,Description,Manufacturer,Manufacturer Part Number,Footprint,Unit USD (approx),Extended USD (approx)
+Dual 8-bit register card (A / B and IR / OUT),J1,1,2,2,Conn_02x19_Odd_Even,,"Pin header 2x19 2.54 mm right angle (card edge), cut from a 2x40 strip",generic (Amazon),HDR-2X19-RA,PinHeader_2x19_P2.54mm_Horizontal,0.24,0.48
+Dual 8-bit register card (A / B and IR / OUT),U1,1,2,2,74HC14,,"Hex Schmitt-trigger inverter, SOIC-14",Nexperia,"74HC14D,653",SOIC-14_3.9x8.7mm_P1.27mm,0.21,0.42
+Dual 8-bit register card (A / B and IR / OUT),U2 U3 U5 U6,4,2,8,74HC173,,"4-bit D register, 3-state, SOIC-16",Texas Instruments,CD74HC173M96,SOIC-16_3.9x9.9mm_P1.27mm,0.55,4.40
+Dual 8-bit register card (A / B and IR / OUT),U4 U7,2,2,4,74HC244,,"Octal 3-state buffer, SOIC-20 wide",Texas Instruments,SN74HC244DWR,SOIC-20W_7.5x12.8mm_P1.27mm,0.45,1.80
+Dual 8-bit register card (A / B and IR / OUT),D1 D2 D3 D4 D5 D6 D7 D8 D9 D10 D11 D12 D13 D14 D15 D16,16,2,32,LED,,LED 3 mm red diffused,generic (Amazon),LED-3MM-RED-DIFF,LED_D3.0mm_Horizontal_O3.81mm_Z2.0mm,0.07,2.08
+Dual 8-bit register card (A / B and IR / OUT),RN1 RN2,2,2,4,R_Network08,2.2k,"Resistor network 2.2k x8 bussed, SIP-9 (LED current)",Bourns,4609X-101-222LF,R_Array_SIP9,0.32,1.28
+Dual 8-bit register card (A / B and IR / OUT),C1 C2 C3 C4 C5 C6 C7,7,2,14,C,100nF,Ceramic 100nF 50V X7R 1206,Samsung Electro-Mechanics,CL31B104KBCNNNC,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,0.03,0.42
+Dual 8-bit register card (A / B and IR / OUT),C8,1,2,2,C,10uF,Ceramic 10uF 25V X5R 1206,Samsung Electro-Mechanics,CL31A106KAHNFNE,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,0.15,0.30
+Dual 8-bit register card (A / B and IR / OUT),SUBTOTAL,,2,,,,"parts $11.18 + PCB fab $4.00 (100 x 100 mm, est.)",,,,,15.18
+Clock and program counter card,J1,1,1,1,Conn_02x12_Odd_Even,,"Pin header 2x12 2.54 mm right angle (card edge), cut from a 2x40 strip",generic (Amazon),HDR-2X12-RA,PinHeader_2x12_P2.54mm_Horizontal,0.15,0.15
+Clock and program counter card,U1,1,1,1,NE555P,,"555 timer, SOIC-8",Texas Instruments,NE555DR,SOIC-8_3.9x4.9mm_P1.27mm,0.30,0.30
+Clock and program counter card,R1 R2,2,1,2,R,1k,Resistor 1k 1% 1206,Yageo,RC1206FR-071KL,R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,0.02,0.04
+Clock and program counter card,C1 C4,2,1,2,C,1uF,Ceramic 1uF 25V X7R 1206,TDK,C3216X7R1E105K085AA,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,0.12,0.24
+Clock and program counter card,C2 C7 C16,3,1,3,C,10uF,Ceramic 10uF 25V X5R 1206,Samsung Electro-Mechanics,CL31A106KAHNFNE,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,0.15,0.45
+Clock and program counter card,C3,1,1,1,C,10nF,Ceramic 10nF 50V X7R 1206,KEMET,C1206C103K5RACTU,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,0.10,0.10
+Clock and program counter card,R3 R7,2,1,2,R,100,Resistor 100 ohm 1% 1206,Yageo,RC1206FR-07100RL,R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,0.02,0.04
+Clock and program counter card,R4 R5 R6 R8 R9,5,1,5,R,10k,Resistor 10k 1% 1206,Yageo,RC1206FR-0710KL,R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,0.02,0.10
+Clock and program counter card,U2 U5,2,1,2,74HC14,,"Hex Schmitt-trigger inverter, SOIC-14",Nexperia,"74HC14D,653",SOIC-14_3.9x8.7mm_P1.27mm,0.21,0.42
+Clock and program counter card,C5 C6 C8 C9 C10 C11 C12 C13 C14 C15,10,1,10,C,100nF,Ceramic 100nF 50V X7R 1206,Samsung Electro-Mechanics,CL31B104KBCNNNC,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,0.03,0.30
+Clock and program counter card,U3,1,1,1,74HC157,,"Quad 2-to-1 mux, SOIC-16",Texas Instruments,SN74HC157DR,SOIC-16_3.9x9.9mm_P1.27mm,0.35,0.35
+Clock and program counter card,U4,1,1,1,74HC08,,"Quad 2-input AND, SOIC-14",Texas Instruments,SN74HC08DR,SOIC-14_3.9x8.7mm_P1.27mm,0.30,0.30
+Clock and program counter card,R10,1,1,1,R,33,Resistor 33 ohm 1% 1206,Yageo,RC1206FR-0733RL,R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,0.02,0.02
+Clock and program counter card,D1 D2 D3 D4 D5 D6 D7 D8,8,1,8,LED,,LED 3 mm blue diffused,generic (Amazon),LED-3MM-BLU-DIFF,LED_D3.0mm_Horizontal_O3.81mm_Z2.0mm,0.07,0.52
+Clock and program counter card,RN1 RN2,2,1,2,R_Network08,10k,"Resistor network 10k x8 bussed, SIP-9",Bourns,4609X-101-103LF,R_Array_SIP9,0.32,0.64
+Clock and program counter card,U6,1,1,1,74HC00,,"Quad 2-input NAND, SOIC-14",Texas Instruments,SN74HC00DR,SOIC-14_3.9x8.7mm_P1.27mm,0.30,0.30
+Clock and program counter card,U7,1,1,1,74HC193,,"4-bit up/down counter, SOIC-16",Texas Instruments,SN74HC193DR,SOIC-16_3.9x9.9mm_P1.27mm,0.60,0.60
+Clock and program counter card,U8,1,1,1,74HC126,,"Quad 3-state buffer (active-high OE), SOIC-14",Texas Instruments,SN74HC126DR,SOIC-14_3.9x8.7mm_P1.27mm,0.35,0.35
+Clock and program counter card,SUBTOTAL,,1,,,,"parts $5.22 + PCB fab $4.00 (100 x 100 mm, est.)",,,,,9.22
+"RAM card (MAR, 16 x 8 bit RAM, programmer)",J1,1,1,1,Conn_02x18_Odd_Even,,"Pin header 2x18 2.54 mm right angle (card edge), cut from a 2x40 strip",generic (Amazon),HDR-2X18-RA,PinHeader_2x18_P2.54mm_Horizontal,0.23,0.23
+"RAM card (MAR, 16 x 8 bit RAM, programmer)",U1,1,1,1,74HC14,,"Hex Schmitt-trigger inverter, SOIC-14",Nexperia,"74HC14D,653",SOIC-14_3.9x8.7mm_P1.27mm,0.21,0.21
+"RAM card (MAR, 16 x 8 bit RAM, programmer)",U2,1,1,1,74HC173,,"4-bit D register, 3-state, SOIC-16",Texas Instruments,CD74HC173M96,SOIC-16_3.9x9.9mm_P1.27mm,0.55,0.55
+"RAM card (MAR, 16 x 8 bit RAM, programmer)",U3 U4 U5,3,1,3,74HC157,,"Quad 2-to-1 mux, SOIC-16",Texas Instruments,SN74HC157DR,SOIC-16_3.9x9.9mm_P1.27mm,0.35,1.05
+"RAM card (MAR, 16 x 8 bit RAM, programmer)",U6,1,1,1,74HC139,,"Dual 2-to-4 decoder, SOIC-16",Texas Instruments,SN74HC139DR,SOIC-16_3.9x9.9mm_P1.27mm,0.35,0.35
+"RAM card (MAR, 16 x 8 bit RAM, programmer)",U7,1,1,1,74HC08,,"Quad 2-input AND, SOIC-14",Texas Instruments,SN74HC08DR,SOIC-14_3.9x8.7mm_P1.27mm,0.30,0.30
+"RAM card (MAR, 16 x 8 bit RAM, programmer)",U8,1,1,1,74HC00,,"Quad 2-input NAND, SOIC-14",Texas Instruments,SN74HC00DR,SOIC-14_3.9x8.7mm_P1.27mm,0.30,0.30
+"RAM card (MAR, 16 x 8 bit RAM, programmer)",U9 U10 U11 U12 U13 U14 U15 U16,8,1,8,74HC670,,"4 x 4 register file, 3-state, SOIC-16 (tube; obsolete, buy now)",Texas Instruments,CD74HC670M,SOIC-16_3.9x9.9mm_P1.27mm,1.45,11.60
+"RAM card (MAR, 16 x 8 bit RAM, programmer)",U17 U18,2,1,2,74HC244,,"Octal 3-state buffer, SOIC-20 wide",Texas Instruments,SN74HC244DWR,SOIC-20W_7.5x12.8mm_P1.27mm,0.45,0.90
+"RAM card (MAR, 16 x 8 bit RAM, programmer)",R1 R3,2,1,2,R,100,Resistor 100 ohm 1% 1206,Yageo,RC1206FR-07100RL,R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,0.02,0.04
+"RAM card (MAR, 16 x 8 bit RAM, programmer)",R2 R4,2,1,2,R,10k,Resistor 10k 1% 1206,Yageo,RC1206FR-0710KL,R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,0.02,0.04
+"RAM card (MAR, 16 x 8 bit RAM, programmer)",C1 C2,2,1,2,C,1uF,Ceramic 1uF 25V X7R 1206,TDK,C3216X7R1E105K085AA,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,0.12,0.24
+"RAM card (MAR, 16 x 8 bit RAM, programmer)",R5,1,1,1,R,100k,Resistor 100k 1% 1206,Yageo,RC1206FR-07100KL,R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,0.02,0.02
+"RAM card (MAR, 16 x 8 bit RAM, programmer)",C3,1,1,1,C,1nF,Ceramic 1nF 50V X7R 1206,Samsung Electro-Mechanics,CL31B102KBCNNNC,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,0.03,0.03
+"RAM card (MAR, 16 x 8 bit RAM, programmer)",U19,1,1,1,74HC393,,"Dual 4-bit ripple counter, SOIC-14",Texas Instruments,SN74HC393DR,SOIC-14_3.9x8.7mm_P1.27mm,0.40,0.40
+"RAM card (MAR, 16 x 8 bit RAM, programmer)",D1 D2 D3 D4,4,1,4,LED,,LED 3 mm blue diffused,generic (Amazon),LED-3MM-BLU-DIFF,LED_D3.0mm_Horizontal_O3.81mm_Z2.0mm,0.07,0.26
+"RAM card (MAR, 16 x 8 bit RAM, programmer)",RN1,1,1,1,R_Network08,10k,"Resistor network 10k x8 bussed, SIP-9",Bourns,4609X-101-103LF,R_Array_SIP9,0.32,0.32
+"RAM card (MAR, 16 x 8 bit RAM, programmer)",D5 D6 D7 D8 D9 D10 D11 D12,8,1,8,LED,,LED 3 mm red diffused,generic (Amazon),LED-3MM-RED-DIFF,LED_D3.0mm_Horizontal_O3.81mm_Z2.0mm,0.07,0.52
+"RAM card (MAR, 16 x 8 bit RAM, programmer)",RN2,1,1,1,R_Network08,2.2k,"Resistor network 2.2k x8 bussed, SIP-9 (LED current)",Bourns,4609X-101-222LF,R_Array_SIP9,0.32,0.32
+"RAM card (MAR, 16 x 8 bit RAM, programmer)",C4 C5 C6 C7 C8 C9 C10 C11 C12 C13 C14 C15 C16 C17 C18 C19 C20 C21 C22,19,1,19,C,100nF,Ceramic 100nF 50V X7R 1206,Samsung Electro-Mechanics,CL31B104KBCNNNC,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,0.03,0.57
+"RAM card (MAR, 16 x 8 bit RAM, programmer)",C23,1,1,1,C,10uF,Ceramic 10uF 25V X5R 1206,Samsung Electro-Mechanics,CL31A106KAHNFNE,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,0.15,0.15
+"RAM card (MAR, 16 x 8 bit RAM, programmer)",SUBTOTAL,,1,,,,"parts $18.40 + PCB fab $4.00 (100 x 100 mm, est.)",,,,,22.40
+ALU and flags card,J1,1,1,1,Conn_02x20_Odd_Even,,"Pin header 2x20 2.54 mm right angle (card edge), cut from a 2x40 strip",generic (Amazon),HDR-2X20-RA,PinHeader_2x20_P2.54mm_Horizontal,0.25,0.25
+ALU and flags card,U1 U2,2,1,2,74HC86,,"Quad 2-input XOR, SOIC-14",Texas Instruments,SN74HC86DR,SOIC-14_3.9x8.7mm_P1.27mm,0.30,0.60
+ALU and flags card,U3 U4,2,1,2,74HC283,,"4-bit binary full adder, SOIC-16",Texas Instruments,CD74HC283M96,SOIC-16_3.9x9.9mm_P1.27mm,0.85,1.70
+ALU and flags card,U5 U6,2,1,2,74HC126,,"Quad 3-state buffer (active-high OE), SOIC-14",Texas Instruments,SN74HC126DR,SOIC-14_3.9x8.7mm_P1.27mm,0.35,0.70
+ALU and flags card,U7,1,1,1,74HC02,,"Quad 2-input NOR, SOIC-14",Nexperia,"74HC02D,653",SOIC-14_3.9x8.7mm_P1.27mm,0.22,0.22
+ALU and flags card,U8,1,1,1,74HC08,,"Quad 2-input AND, SOIC-14",Texas Instruments,SN74HC08DR,SOIC-14_3.9x8.7mm_P1.27mm,0.30,0.30
+ALU and flags card,U9,1,1,1,74HC173,,"4-bit D register, 3-state, SOIC-16",Texas Instruments,CD74HC173M96,SOIC-16_3.9x9.9mm_P1.27mm,0.55,0.55
+ALU and flags card,U10,1,1,1,74HC14,,"Hex Schmitt-trigger inverter, SOIC-14",Nexperia,"74HC14D,653",SOIC-14_3.9x8.7mm_P1.27mm,0.21,0.21
+ALU and flags card,D1 D2 D3 D4 D5 D6 D7 D8,8,1,8,LED,,LED 3 mm green diffused,generic (Amazon),LED-3MM-GRN-DIFF,LED_D3.0mm_Horizontal_O3.81mm_Z2.0mm,0.07,0.52
+ALU and flags card,RN1,1,1,1,R_Network08,2.2k,"Resistor network 2.2k x8 bussed, SIP-9 (LED current)",Bourns,4609X-101-222LF,R_Array_SIP9,0.32,0.32
+ALU and flags card,D9 D10,2,1,2,LED,,LED 3 mm blue diffused,generic (Amazon),LED-3MM-BLU-DIFF,LED_D3.0mm_Horizontal_O3.81mm_Z2.0mm,0.07,0.13
+ALU and flags card,RN2,1,1,1,R_Network08,10k,"Resistor network 10k x8 bussed, SIP-9",Bourns,4609X-101-103LF,R_Array_SIP9,0.32,0.32
+ALU and flags card,C1 C2 C3 C4 C5 C6 C7 C8 C9 C10,10,1,10,C,100nF,Ceramic 100nF 50V X7R 1206,Samsung Electro-Mechanics,CL31B104KBCNNNC,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,0.03,0.30
+ALU and flags card,C11,1,1,1,C,10uF,Ceramic 10uF 25V X5R 1206,Samsung Electro-Mechanics,CL31A106KAHNFNE,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,0.15,0.15
+ALU and flags card,SUBTOTAL,,1,,,,"parts $6.27 + PCB fab $4.00 (100 x 100 mm, est.)",,,,,10.27
+"Multiplier card (MUL: A x B, low 8 bits)",J1,1,1,1,Conn_02x17_Odd_Even,,"Pin header 2x17 2.54 mm right angle (card edge), cut from a 2x40 strip",generic (Amazon),HDR-2X17-RA,PinHeader_2x17_P2.54mm_Horizontal,0.21,0.21
+"Multiplier card (MUL: A x B, low 8 bits)",U1 U2 U3 U4 U7 U8 U11 U14 U16,9,1,9,74HC08,,"Quad 2-input AND, SOIC-14",Texas Instruments,SN74HC08DR,SOIC-14_3.9x8.7mm_P1.27mm,0.30,2.70
+"Multiplier card (MUL: A x B, low 8 bits)",U5 U6 U9 U10 U12 U15 U17 U18,8,1,8,74HC283,,"4-bit binary full adder, SOIC-16",Texas Instruments,CD74HC283M96,SOIC-16_3.9x9.9mm_P1.27mm,0.85,6.80
+"Multiplier card (MUL: A x B, low 8 bits)",U13,1,1,1,74HC86,,"Quad 2-input XOR, SOIC-14",Texas Instruments,SN74HC86DR,SOIC-14_3.9x8.7mm_P1.27mm,0.30,0.30
+"Multiplier card (MUL: A x B, low 8 bits)",U19,1,1,1,74HC00,,"Quad 2-input NAND, SOIC-14",Texas Instruments,SN74HC00DR,SOIC-14_3.9x8.7mm_P1.27mm,0.30,0.30
+"Multiplier card (MUL: A x B, low 8 bits)",U20,1,1,1,74HC244,,"Octal 3-state buffer, SOIC-20 wide",Texas Instruments,SN74HC244DWR,SOIC-20W_7.5x12.8mm_P1.27mm,0.45,0.45
+"Multiplier card (MUL: A x B, low 8 bits)",D1 D2 D3 D4 D5 D6 D7 D8,8,1,8,LED,,LED 3 mm green diffused,generic (Amazon),LED-3MM-GRN-DIFF,LED_D3.0mm_Horizontal_O3.81mm_Z2.0mm,0.07,0.52
+"Multiplier card (MUL: A x B, low 8 bits)",RN1,1,1,1,R_Network08,2.2k,"Resistor network 2.2k x8 bussed, SIP-9 (LED current)",Bourns,4609X-101-222LF,R_Array_SIP9,0.32,0.32
+"Multiplier card (MUL: A x B, low 8 bits)",C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C11 C12 C13 C14 C15 C16 C17 C18 C19 C20,20,1,20,C,100nF,Ceramic 100nF 50V X7R 1206,Samsung Electro-Mechanics,CL31B104KBCNNNC,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,0.03,0.60
+"Multiplier card (MUL: A x B, low 8 bits)",C21,1,1,1,C,10uF,Ceramic 10uF 25V X5R 1206,Samsung Electro-Mechanics,CL31A106KAHNFNE,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,0.15,0.15
+"Multiplier card (MUL: A x B, low 8 bits)",SUBTOTAL,,1,,,,"parts $12.35 + PCB fab $4.00 (100 x 100 mm, est.)",,,,,16.35
+Divider card 1 (stages 7-4),J1,1,1,1,Conn_02x22_Odd_Even,,"Pin header 2x22 2.54 mm right angle (card edge), cut from a 2x40 strip",generic (Amazon),HDR-2X22-RA,PinHeader_2x22_P2.54mm_Horizontal,0.28,0.28
+Divider card 1 (stages 7-4),U1 U2,2,1,2,74HC14,,"Hex Schmitt-trigger inverter, SOIC-14",Nexperia,"74HC14D,653",SOIC-14_3.9x8.7mm_P1.27mm,0.21,0.42
+Divider card 1 (stages 7-4),U3 U4 U8 U9 U12 U13 U16 U17,8,1,8,74HC283,,"4-bit binary full adder, SOIC-16",Texas Instruments,CD74HC283M96,SOIC-16_3.9x9.9mm_P1.27mm,0.85,6.80
+Divider card 1 (stages 7-4),U5,1,1,1,74HC32,,"Quad 2-input OR, SOIC-14",Texas Instruments,SN74HC32DR,SOIC-14_3.9x8.7mm_P1.27mm,0.30,0.30
+Divider card 1 (stages 7-4),U6 U7 U10 U11 U14 U15 U18 U19,8,1,8,74HC157,,"Quad 2-to-1 mux, SOIC-16",Texas Instruments,SN74HC157DR,SOIC-16_3.9x9.9mm_P1.27mm,0.35,2.80
+Divider card 1 (stages 7-4),D1 D2 D3 D4 D5 D6 D7 D8 D9 D10 D11 D12,12,1,12,LED,,LED 3 mm green diffused,generic (Amazon),LED-3MM-GRN-DIFF,LED_D3.0mm_Horizontal_O3.81mm_Z2.0mm,0.07,0.78
+Divider card 1 (stages 7-4),RN1 RN2,2,1,2,R_Network08,2.2k,"Resistor network 2.2k x8 bussed, SIP-9 (LED current)",Bourns,4609X-101-222LF,R_Array_SIP9,0.32,0.64
+Divider card 1 (stages 7-4),C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C11 C12 C13 C14 C15 C16 C17 C18 C19,19,1,19,C,100nF,Ceramic 100nF 50V X7R 1206,Samsung Electro-Mechanics,CL31B104KBCNNNC,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,0.03,0.57
+Divider card 1 (stages 7-4),C20,1,1,1,C,10uF,Ceramic 10uF 25V X5R 1206,Samsung Electro-Mechanics,CL31A106KAHNFNE,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,0.15,0.15
+Divider card 1 (stages 7-4),SUBTOTAL,,1,,,,"parts $12.74 + PCB fab $4.00 (100 x 100 mm, est.)",,,,,16.74
+"Divider card 2 (stages 3-0, DIV quotient / MOD remainder)",J1,1,1,1,Conn_02x21_Odd_Even,,"Pin header 2x21 2.54 mm right angle (card edge), cut from a 2x40 strip",generic (Amazon),HDR-2X21-RA,PinHeader_2x21_P2.54mm_Horizontal,0.26,0.26
+"Divider card 2 (stages 3-0, DIV quotient / MOD remainder)",U1 U2 U6 U7 U10 U11 U14 U15,8,1,8,74HC283,,"4-bit binary full adder, SOIC-16",Texas Instruments,CD74HC283M96,SOIC-16_3.9x9.9mm_P1.27mm,0.85,6.80
+"Divider card 2 (stages 3-0, DIV quotient / MOD remainder)",U3,1,1,1,74HC32,,"Quad 2-input OR, SOIC-14",Texas Instruments,SN74HC32DR,SOIC-14_3.9x8.7mm_P1.27mm,0.30,0.30
+"Divider card 2 (stages 3-0, DIV quotient / MOD remainder)",U4 U5 U8 U9 U12 U13 U16 U17,8,1,8,74HC157,,"Quad 2-to-1 mux, SOIC-16",Texas Instruments,SN74HC157DR,SOIC-16_3.9x9.9mm_P1.27mm,0.35,2.80
+"Divider card 2 (stages 3-0, DIV quotient / MOD remainder)",U18,1,1,1,74HC00,,"Quad 2-input NAND, SOIC-14",Texas Instruments,SN74HC00DR,SOIC-14_3.9x8.7mm_P1.27mm,0.30,0.30
+"Divider card 2 (stages 3-0, DIV quotient / MOD remainder)",U19 U20,2,1,2,74HC244,,"Octal 3-state buffer, SOIC-20 wide",Texas Instruments,SN74HC244DWR,SOIC-20W_7.5x12.8mm_P1.27mm,0.45,0.90
+"Divider card 2 (stages 3-0, DIV quotient / MOD remainder)",D1 D2 D3 D4 D5 D6 D7 D8 D9 D10 D11 D12 D13 D14 D15 D16,16,1,16,LED,,LED 3 mm green diffused,generic (Amazon),LED-3MM-GRN-DIFF,LED_D3.0mm_Horizontal_O3.81mm_Z2.0mm,0.07,1.04
+"Divider card 2 (stages 3-0, DIV quotient / MOD remainder)",RN1 RN2,2,1,2,R_Network08,2.2k,"Resistor network 2.2k x8 bussed, SIP-9 (LED current)",Bourns,4609X-101-222LF,R_Array_SIP9,0.32,0.64
+"Divider card 2 (stages 3-0, DIV quotient / MOD remainder)",C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C11 C12 C13 C14 C15 C16 C17 C18 C19 C20,20,1,20,C,100nF,Ceramic 100nF 50V X7R 1206,Samsung Electro-Mechanics,CL31B104KBCNNNC,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,0.03,0.60
+"Divider card 2 (stages 3-0, DIV quotient / MOD remainder)",C21,1,1,1,C,10uF,Ceramic 10uF 25V X5R 1206,Samsung Electro-Mechanics,CL31A106KAHNFNE,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,0.15,0.15
+"Divider card 2 (stages 3-0, DIV quotient / MOD remainder)",SUBTOTAL,,1,,,,"parts $13.79 + PCB fab $4.00 (100 x 100 mm, est.)",,,,,17.79
+"Control unit card 1 (step counter, fetch, LDA-JMZ)",U1,1,1,1,74HC393,,"Dual 4-bit ripple counter, SOIC-14",Texas Instruments,SN74HC393DR,SOIC-14_3.9x8.7mm_P1.27mm,0.40,0.40
+"Control unit card 1 (step counter, fetch, LDA-JMZ)",U2,1,1,1,74HC74,,"Dual D flip-flop, SOIC-14",Nexperia,"74HC74D,653",SOIC-14_3.9x8.7mm_P1.27mm,0.23,0.23
+"Control unit card 1 (step counter, fetch, LDA-JMZ)",U3,1,1,1,74HC32,,"Quad 2-input OR, SOIC-14",Texas Instruments,SN74HC32DR,SOIC-14_3.9x8.7mm_P1.27mm,0.30,0.30
+"Control unit card 1 (step counter, fetch, LDA-JMZ)",D1 D2 D3 D4,4,1,4,LED,,LED 3 mm blue diffused,generic (Amazon),LED-3MM-BLU-DIFF,LED_D3.0mm_Horizontal_O3.81mm_Z2.0mm,0.07,0.26
+"Control unit card 1 (step counter, fetch, LDA-JMZ)",RN1,1,1,1,R_Network08,10k,"Resistor network 10k x8 bussed, SIP-9",Bourns,4609X-101-103LF,R_Array_SIP9,0.32,0.32
+"Control unit card 1 (step counter, fetch, LDA-JMZ)",U4 U5 U6 U7 U8 U9 U10 U11 U12,9,1,9,74HC138,,"3-to-8 decoder, SOIC-16",Texas Instruments,SN74HC138DR,SOIC-16_3.9x9.9mm_P1.27mm,0.35,3.15
+"Control unit card 1 (step counter, fetch, LDA-JMZ)",D5 D6 D7 D8 D9 D10 D11 D12 D13 D14 D15 D16 D17 D18 D19 D20 D21 D22 D23 D24 D25 D26 D27 D28 D29 D30 D31 D32 D33 D34 D35 D36 D37 D38 D39 D40 D41 D42 D43 D44 D45 D46,42,1,42,BAT43,,"Schottky diode 30V 200mA, SOD-123 (BAT43W)",Panjit International Inc.,BAT43W_R1_00001,D_SOD-123,0.10,4.20
+"Control unit card 1 (step counter, fetch, LDA-JMZ)",R1,1,1,1,R,10k,Resistor 10k 1% 1206,Yageo,RC1206FR-0710KL,R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,0.02,0.02
+"Control unit card 1 (step counter, fetch, LDA-JMZ)",J1,1,1,1,Conn_02x23_Odd_Even,,"Pin header 2x23 2.54 mm right angle (card edge), cut from a 2x40 strip",generic (Amazon),HDR-2X23-RA,PinHeader_2x23_P2.54mm_Horizontal,0.29,0.29
+"Control unit card 1 (step counter, fetch, LDA-JMZ)",C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C11 C12,12,1,12,C,100nF,Ceramic 100nF 50V X7R 1206,Samsung Electro-Mechanics,CL31B104KBCNNNC,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,0.03,0.36
+"Control unit card 1 (step counter, fetch, LDA-JMZ)",C13,1,1,1,C,10uF,Ceramic 10uF 25V X5R 1206,Samsung Electro-Mechanics,CL31A106KAHNFNE,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,0.15,0.15
+"Control unit card 1 (step counter, fetch, LDA-JMZ)",SUBTOTAL,,1,,,,"parts $9.68 + PCB fab $4.00 (100 x 100 mm, est.)",,,,,13.68
+"Control unit card 2 (MUL-HLT, control outputs)",U1 U2 U3 U4 U5 U6,6,1,6,74HC138,,"3-to-8 decoder, SOIC-16",Texas Instruments,SN74HC138DR,SOIC-16_3.9x9.9mm_P1.27mm,0.35,2.10
+"Control unit card 2 (MUL-HLT, control outputs)",R1 R2 R3 R4 R5 R6 R7 R8 R9 R10 R11 R12 R13 R14 R15 R16 R17 R18 R19,19,1,19,R,10k,Resistor 10k 1% 1206,Yageo,RC1206FR-0710KL,R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,0.02,0.38
+"Control unit card 2 (MUL-HLT, control outputs)",U7 U8 U9,3,1,3,74HC14,,"Hex Schmitt-trigger inverter, SOIC-14",Nexperia,"74HC14D,653",SOIC-14_3.9x8.7mm_P1.27mm,0.21,0.63
+"Control unit card 2 (MUL-HLT, control outputs)",D1 D2 D3 D4 D5 D6 D7 D8 D9 D10 D11 D12 D13 D14 D15 D16 D17 D18 D19 D20 D21 D22 D23 D24 D25 D26 D27,27,1,27,BAT43,,"Schottky diode 30V 200mA, SOD-123 (BAT43W)",Panjit International Inc.,BAT43W_R1_00001,D_SOD-123,0.10,2.70
+"Control unit card 2 (MUL-HLT, control outputs)",D28 D29 D30 D31 D32 D33 D34 D35 D36 D37 D38 D39 D40 D41 D42 D43 D44 D45,18,1,18,LED,,LED 3 mm blue diffused,generic (Amazon),LED-3MM-BLU-DIFF,LED_D3.0mm_Horizontal_O3.81mm_Z2.0mm,0.07,1.17
+"Control unit card 2 (MUL-HLT, control outputs)",RN1 RN2 RN3,3,1,3,R_Network08,10k,"Resistor network 10k x8 bussed, SIP-9",Bourns,4609X-101-103LF,R_Array_SIP9,0.32,0.96
+"Control unit card 2 (MUL-HLT, control outputs)",J1,1,1,1,Conn_02x25_Odd_Even,,"Pin header 2x25 2.54 mm right angle (card edge), cut from a 2x40 strip",generic (Amazon),HDR-2X25-RA,PinHeader_2x25_P2.54mm_Horizontal,0.31,0.31
+"Control unit card 2 (MUL-HLT, control outputs)",C1 C2 C3 C4 C5 C6 C7 C8 C9,9,1,9,C,100nF,Ceramic 100nF 50V X7R 1206,Samsung Electro-Mechanics,CL31B104KBCNNNC,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,0.03,0.27
+"Control unit card 2 (MUL-HLT, control outputs)",C10,1,1,1,C,10uF,Ceramic 10uF 25V X5R 1206,Samsung Electro-Mechanics,CL31A106KAHNFNE,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,0.15,0.15
+"Control unit card 2 (MUL-HLT, control outputs)",SUBTOTAL,,1,,,,"parts $8.67 + PCB fab $4.00 (100 x 100 mm, est.)",,,,,12.67
+Binary to BCD card (double dabble),U1 U5 U7 U10 U14 U16,6,1,6,74HC86,,"Quad 2-input XOR, SOIC-14",Texas Instruments,SN74HC86DR,SOIC-14_3.9x8.7mm_P1.27mm,0.30,1.80
+Binary to BCD card (double dabble),U2 U6 U8 U9 U11 U15 U17,7,1,7,74HC02,,"Quad 2-input NOR, SOIC-14",Nexperia,"74HC02D,653",SOIC-14_3.9x8.7mm_P1.27mm,0.22,1.54
+Binary to BCD card (double dabble),U3 U12,2,1,2,74HC32,,"Quad 2-input OR, SOIC-14",Texas Instruments,SN74HC32DR,SOIC-14_3.9x8.7mm_P1.27mm,0.30,0.60
+Binary to BCD card (double dabble),U4 U13,2,1,2,74HC08,,"Quad 2-input AND, SOIC-14",Texas Instruments,SN74HC08DR,SOIC-14_3.9x8.7mm_P1.27mm,0.30,0.60
+Binary to BCD card (double dabble),J1,1,1,1,Conn_02x11_Odd_Even,,"Pin header 2x11 2.54 mm right angle (card edge), cut from a 2x40 strip",generic (Amazon),HDR-2X11-RA,PinHeader_2x11_P2.54mm_Horizontal,0.14,0.14
+Binary to BCD card (double dabble),D1 D2 D3 D4 D5 D6 D7 D8 D9 D10,10,1,10,LED,,LED 3 mm green diffused,generic (Amazon),LED-3MM-GRN-DIFF,LED_D3.0mm_Horizontal_O3.81mm_Z2.0mm,0.07,0.65
+Binary to BCD card (double dabble),RN1 RN2,2,1,2,R_Network08,2.2k,"Resistor network 2.2k x8 bussed, SIP-9 (LED current)",Bourns,4609X-101-222LF,R_Array_SIP9,0.32,0.64
+Binary to BCD card (double dabble),C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C11 C12 C13 C14 C15 C16 C17,17,1,17,C,100nF,Ceramic 100nF 50V X7R 1206,Samsung Electro-Mechanics,CL31B104KBCNNNC,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,0.03,0.51
+Binary to BCD card (double dabble),C18,1,1,1,C,10uF,Ceramic 10uF 25V X5R 1206,Samsung Electro-Mechanics,CL31A106KAHNFNE,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,0.15,0.15
+Binary to BCD card (double dabble),SUBTOTAL,,1,,,,"parts $6.63 + PCB fab $4.00 (100 x 100 mm, est.)",,,,,10.63
+"Base board (11 card slots, front panel, display, power)",J1,1,1,1,USB_B,,"USB-B receptacle, through hole",On Shore Technology,USB-B1HSW6,USB_B_OST_USB-B1HSxx_Horizontal,0.90,0.90
+"Base board (11 card slots, front panel, display, power)",SW1 SW3 SW4 SW5 SW9,5,1,5,SW_SPDT,,"Slide switch SPDT, through hole",C&K,OS102011MS2QN1,SW_Slide_SPDT_Straight_CK_OS102011MS2Q,0.50,2.50
+"Base board (11 card slots, front panel, display, power)",F1,1,1,1,Polyfuse,,"PTC resettable fuse 1.0 A hold, radial",Bourns,MF-RHT100-0,Fuse_Bourns_MF-RHT100,0.80,0.80
+"Base board (11 card slots, front panel, display, power)",C1,1,1,1,C_Polarized,470uF 10V,"Electrolytic 470uF 10V, 8 mm dia, 3.5 mm pitch",Panasonic,ECA-1AM471,CP_Radial_D8.0mm_P3.50mm,0.30,0.30
+"Base board (11 card slots, front panel, display, power)",D1,1,1,1,LED,,LED 3 mm green diffused,generic (Amazon),LED-3MM-GRN-DIFF,LED_D3.0mm,0.07,0.07
+"Base board (11 card slots, front panel, display, power)",R1,1,1,1,R,2.2k,Resistor 2.2k 1% 1206,Stackpole,RMCF1206FT2K20,R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,0.03,0.03
+"Base board (11 card slots, front panel, display, power)",SW2 SW6 SW10 SW11,4,1,4,SW_Push,,"Tactile switch 6 mm, through hole",Omron,B3F-1000,SW_PUSH_6mm,0.20,0.80
+"Base board (11 card slots, front panel, display, power)",RV1,1,1,1,R_Potentiometer,,Trimmer 100k vertical 10 mm (clock speed),Amphenol Piher,PT10MV10-104A2020-S,Potentiometer_Piher_PT-10-V10_Vertical,0.70,0.70
+"Base board (11 card slots, front panel, display, power)",SW7,1,1,1,SW_DIP_x04,,"DIP switch 4-position, through hole",CTS,206-4ST,SW_DIP_SPSTx04_Slide_9.78x12.34mm_W7.62mm_P2.54mm,0.70,0.70
+"Base board (11 card slots, front panel, display, power)",SW8,1,1,1,SW_DIP_x08,,"DIP switch 8-position, through hole",CTS,206-8ST,SW_DIP_SPSTx08_Slide_9.78x22.5mm_W7.62mm_P2.54mm,1.00,1.00
+"Base board (11 card slots, front panel, display, power)",RN1 RN2 RN3,3,1,3,R_Network08,10k,"Resistor network 10k x8 bussed, SIP-9",Bourns,4609X-101-103LF,R_Array_SIP9,0.32,0.96
+"Base board (11 card slots, front panel, display, power)",U1,1,1,1,74HC244,,"Octal 3-state buffer, SOIC-20 wide",Texas Instruments,SN74HC244DWR,SOIC-20W_7.5x12.8mm_P1.27mm,0.45,0.45
+"Base board (11 card slots, front panel, display, power)",D2 D3 D4 D5 D6 D7 D8 D9,8,1,8,LED,,LED 3 mm red diffused,generic (Amazon),LED-3MM-RED-DIFF,LED_D3.0mm,0.07,0.52
+"Base board (11 card slots, front panel, display, power)",RN4,1,1,1,R_Network08,2.2k,"Resistor network 2.2k x8 bussed, SIP-9 (LED current)",Bourns,4609X-101-222LF,R_Array_SIP9,0.32,0.32
+"Base board (11 card slots, front panel, display, power)",U2 U3 U4,3,1,3,74HC4511,,"BCD to 7-segment latch/decoder/driver, SOIC-16",Texas Instruments,CD74HC4511M96,SOIC-16_3.9x9.9mm_P1.27mm,0.55,1.65
+"Base board (11 card slots, front panel, display, power)",DS1 DS2 DS3,3,1,3,SC39-11EWA,,"7-segment 0.39in red, common cathode (alt: SC39-11SURKWA)",Kingbright,SC39-11EWA,Sx39-1xxxxx,2.05,6.15
+"Base board (11 card slots, front panel, display, power)",R2 R3 R4 R5 R6 R7 R8 R9 R10 R11 R12 R13 R14 R15 R16 R17 R18 R19 R20 R21 R22,21,1,21,R,470,Resistor 470 ohm 1% 1206,Yageo,RC1206FR-07470RL,R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,0.02,0.42
+"Base board (11 card slots, front panel, display, power)",U5 U6,2,1,2,74HC32,,"Quad 2-input OR, SOIC-14",Texas Instruments,SN74HC32DR,SOIC-14_3.9x8.7mm_P1.27mm,0.30,0.60
+"Base board (11 card slots, front panel, display, power)",C2 C3 C4 C5 C6 C7,6,1,6,C,100nF,Ceramic 100nF 50V X7R 1206,Samsung Electro-Mechanics,CL31B104KBCNNNC,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,0.03,0.18
+"Base board (11 card slots, front panel, display, power)",C8,1,1,1,C,10uF,Ceramic 10uF 25V X5R 1206,Samsung Electro-Mechanics,CL31A106KAHNFNE,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,0.15,0.15
+"Base board (11 card slots, front panel, display, power)",J2,1,1,1,Conn_02x18_Odd_Even,,"Female socket 2x18 2.54 mm vertical (base board slot), cut from a 2x40 strip",generic (Amazon),SKT-2X18-V,PinSocket_2x18_P2.54mm_Vertical,0.40,0.40
+"Base board (11 card slots, front panel, display, power)",J3,1,1,1,Conn_02x11_Odd_Even,,"Female socket 2x11 2.54 mm vertical (base board slot), cut from a 2x40 strip",generic (Amazon),SKT-2X11-V,PinSocket_2x11_P2.54mm_Vertical,0.26,0.26
+"Base board (11 card slots, front panel, display, power)",J4,1,1,1,Conn_02x12_Odd_Even,,"Female socket 2x12 2.54 mm vertical (base board slot), cut from a 2x40 strip",generic (Amazon),SKT-2X12-V,PinSocket_2x12_P2.54mm_Vertical,0.28,0.28
+"Base board (11 card slots, front panel, display, power)",J5 J9,2,1,2,Conn_02x19_Odd_Even,,"Female socket 2x19 2.54 mm vertical (base board slot), cut from a 2x40 strip",generic (Amazon),SKT-2X19-V,PinSocket_2x19_P2.54mm_Vertical,0.42,0.84
+"Base board (11 card slots, front panel, display, power)",J6,1,1,1,Conn_02x25_Odd_Even,,"Female socket 2x25 2.54 mm vertical (base board slot), cut from a 2x40 strip",generic (Amazon),SKT-2X25-V,PinSocket_2x25_P2.54mm_Vertical,0.55,0.55
+"Base board (11 card slots, front panel, display, power)",J7,1,1,1,Conn_02x23_Odd_Even,,"Female socket 2x23 2.54 mm vertical (base board slot), cut from a 2x40 strip",generic (Amazon),SKT-2X23-V,PinSocket_2x23_P2.54mm_Vertical,0.51,0.51
+"Base board (11 card slots, front panel, display, power)",J8,1,1,1,Conn_02x20_Odd_Even,,"Female socket 2x20 2.54 mm vertical (base board slot), cut from a 2x40 strip",generic (Amazon),SKT-2X20-V,PinSocket_2x20_P2.54mm_Vertical,0.45,0.45
+"Base board (11 card slots, front panel, display, power)",J10,1,1,1,Conn_02x17_Odd_Even,,"Female socket 2x17 2.54 mm vertical (base board slot), cut from a 2x40 strip",generic (Amazon),SKT-2X17-V,PinSocket_2x17_P2.54mm_Vertical,0.38,0.38
+"Base board (11 card slots, front panel, display, power)",J11,1,1,1,Conn_02x21_Odd_Even,,"Female socket 2x21 2.54 mm vertical (base board slot), cut from a 2x40 strip",generic (Amazon),SKT-2X21-V,PinSocket_2x21_P2.54mm_Vertical,0.47,0.47
+"Base board (11 card slots, front panel, display, power)",J12,1,1,1,Conn_02x22_Odd_Even,,"Female socket 2x22 2.54 mm vertical (base board slot), cut from a 2x40 strip",generic (Amazon),SKT-2X22-V,PinSocket_2x22_P2.54mm_Vertical,0.49,0.49
+"Base board (11 card slots, front panel, display, power)",SUBTOTAL,,1,,,,"parts $23.82 + PCB fab $18.00 (120 x 243 mm, est.)",,,,,41.83
+SYSTEM,,6,1,6,,,M3 x 10 mm hex standoff + 2 M3 screws (base board feet),generic,,,0.30,1.80
+SYSTEM,,1,1,1,,,5 V 2 A USB charger + USB-A to USB-B cable (the base takes power from its USB-B jack only),generic,,,7.00,7.00
+SYSTEM,,1,1,1,,,"PCB shipping, one combined order (JLCPCB quote, Dec 2026: 2.24 kg, 5 of each design)",JLCPCB,,,37.50,37.50
+SYSTEM,,1,1,1,,,"Amazon packs, rest of the pack price (spare LEDs, header strip left over; see BOM_amazon.xlsx)",Amazon,,,21.73,21.73
+SYSTEM,SUBTOTAL,,,,,,"standoffs, USB charger and cable, shipping, Amazon packs",,,,,68.03
+TOTAL,,,,,,,"whole computer, approx. USD (estimate, verify prices)",,,,,254.78

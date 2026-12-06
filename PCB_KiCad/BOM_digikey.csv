@@ -1,0 +1,44 @@
+Quantity,Manufacturer Part Number,Manufacturer,Description,Customer Reference,Note
+4,SN74HC00DR,Texas Instruments,"Quad 2-input NAND, SOIC-14","CLK/PC 1, RAM 1, MUL 1, DIV2 1",clock/PC card: 1 (U6); RAM card: 1 (U8); multiplier card: 1 (U19); divider card 2: 1 (U18)
+8,"74HC02D,653",Nexperia,"Quad 2-input NOR, SOIC-14","ALU 1, BCD 7","ALU card: 1 (U7); BCD card: 7 (U2, U6, U8, U9, U11, U15, U17)"
+14,SN74HC08DR,Texas Instruments,"Quad 2-input AND, SOIC-14","CLK/PC 1, RAM 1, ALU 1, MUL 9, BCD 2","clock/PC card: 1 (U4); RAM card: 1 (U7); ALU card: 1 (U8); multiplier card: 9 (U1-U4, U7, U8, U11, U14, U16); BCD card: 2 (U4, U13)"
+11,"74HC14D,653",Nexperia,"Hex Schmitt-trigger inverter, SOIC-14","REG 2x1, CLK/PC 2, RAM 1, ALU 1, DIV1 2, CU2 3","register cards (A/B and IR/OUT): 1 on each of 2 (U1); clock/PC card: 2 (U2, U5); RAM card: 1 (U1); ALU card: 1 (U10); divider card 1: 2 (U1, U2); control card 2: 3 (U7-U9)"
+7,SN74HC32DR,Texas Instruments,"Quad 2-input OR, SOIC-14","DIV1 1, DIV2 1, CU1 1, BCD 2, BASE 2","divider card 1: 1 (U5); divider card 2: 1 (U3); control card 1: 1 (U3); BCD card: 2 (U3, U12); base board: 2 (U5, U6)"
+1,"74HC74D,653",Nexperia,"Dual D flip-flop, SOIC-14",CU1 1,control card 1: 1 (U2)
+9,SN74HC86DR,Texas Instruments,"Quad 2-input XOR, SOIC-14","ALU 2, MUL 1, BCD 6","ALU card: 2 (U1, U2); multiplier card: 1 (U13); BCD card: 6 (U1, U5, U7, U10, U14, U16)"
+3,SN74HC126DR,Texas Instruments,"Quad 3-state buffer (active-high OE), SOIC-14","CLK/PC 1, ALU 2","clock/PC card: 1 (U8); ALU card: 2 (U5, U6)"
+2,SN74HC393DR,Texas Instruments,"Dual 4-bit ripple counter, SOIC-14","RAM 1, CU1 1",RAM card: 1 (U19); control card 1: 1 (U1)
+15,SN74HC138DR,Texas Instruments,"3-to-8 decoder, SOIC-16","CU1 9, CU2 6",control card 1: 9 (U4-U12); control card 2: 6 (U1-U6)
+1,SN74HC139DR,Texas Instruments,"Dual 2-to-4 decoder, SOIC-16",RAM 1,RAM card: 1 (U6)
+20,SN74HC157DR,Texas Instruments,"Quad 2-to-1 mux, SOIC-16","CLK/PC 1, RAM 3, DIV1 8, DIV2 8","clock/PC card: 1 (U3); RAM card: 3 (U3-U5); divider card 1: 8 (U6, U7, U10, U11, U14, U15, U18, U19); divider card 2: 8 (U4, U5, U8, U9, U12, U13, U16, U17)"
+10,CD74HC173M96,Texas Instruments,"4-bit D register, 3-state, SOIC-16","REG 2x4, RAM 1, ALU 1","register cards (A/B and IR/OUT): 4 on each of 2 (U2, U3, U5, U6); RAM card: 1 (U2); ALU card: 1 (U9)"
+1,SN74HC193DR,Texas Instruments,"4-bit up/down counter, SOIC-16",CLK/PC 1,clock/PC card: 1 (U7)
+26,CD74HC283M96,Texas Instruments,"4-bit binary full adder, SOIC-16","ALU 2, MUL 8, DIV1 8, DIV2 8","ALU card: 2 (U3, U4); multiplier card: 8 (U5, U6, U9, U10, U12, U15, U17, U18); divider card 1: 8 (U3, U4, U8, U9, U12, U13, U16, U17); divider card 2: 8 (U1, U2, U6, U7, U10, U11, U14, U15)"
+3,CD74HC4511M96,Texas Instruments,"BCD to 7-segment latch/decoder/driver, SOIC-16",BASE 3,base board: 3 (U2-U4)
+10,CD74HC670M,Texas Instruments,"4 x 4 register file, 3-state, SOIC-16 (tube; obsolete, buy now) (need 8 + 2 spare)",RAM 8,RAM card: 8 (U9-U16); plus 2 spare
+10,SN74HC244DWR,Texas Instruments,"Octal 3-state buffer, SOIC-20 wide","REG 2x2, RAM 2, MUL 1, DIV2 2, BASE 1","register cards (A/B and IR/OUT): 2 on each of 2 (U4, U7); RAM card: 2 (U17, U18); multiplier card: 1 (U20); divider card 2: 2 (U19, U20); base board: 1 (U1)"
+1,NE555DR,Texas Instruments,"555 timer, SOIC-8",CLK/PC 1,clock/PC card: 1 (U1)
+10,RC1206FR-0733RL,Yageo,Resistor 33 ohm 1% 1206 (need 1 + 9 spare),CLK/PC 1,clock/PC card: 1 (R10); plus 9 spare
+10,RC1206FR-07100RL,Yageo,Resistor 100 ohm 1% 1206 (need 4 + 6 spare),"CLK/PC 2, RAM 2","clock/PC card: 2 (R3, R7); RAM card: 2 (R1, R3); plus 6 spare"
+24,RC1206FR-07470RL,Yageo,Resistor 470 ohm 1% 1206 (need 21 + 3 spare),BASE 21,base board: 21 (R2-R22); plus 3 spare
+10,RC1206FR-071KL,Yageo,Resistor 1k 1% 1206 (need 2 + 8 spare),CLK/PC 2,"clock/PC card: 2 (R1, R2); plus 8 spare"
+10,RMCF1206FT2K20,Stackpole,Resistor 2.2k 1% 1206 (need 1 + 9 spare),BASE 1,base board: 1 (R1); plus 9 spare
+30,RC1206FR-0710KL,Yageo,Resistor 10k 1% 1206 (need 27 + 3 spare),"CLK/PC 5, RAM 2, CU1 1, CU2 19","clock/PC card: 5 (R4-R6, R8, R9); RAM card: 2 (R2, R4); control card 1: 1 (R1); control card 2: 19 (R1-R19); plus 3 spare"
+10,RC1206FR-07100KL,Yageo,Resistor 100k 1% 1206 (need 1 + 9 spare),RAM 1,RAM card: 1 (R5); plus 9 spare
+11,4609X-101-103LF,Bourns,"Resistor network 10k x8 bussed, SIP-9","CLK/PC 2, RAM 1, ALU 1, CU1 1, CU2 3, BASE 3","clock/PC card: 2 (RN1, RN2); RAM card: 1 (RN1); ALU card: 1 (RN2); control card 1: 1 (RN1); control card 2: 3 (RN1-RN3); base board: 3 (RN1-RN3)"
+14,4609X-101-222LF,Bourns,"Resistor network 2.2k x8 bussed, SIP-9 (LED current)",REGx2 RAM ALU MUL DIV1 DIV2 BCD BASE,"register cards (A/B and IR/OUT): 2 on each of 2 (RN1, RN2); RAM card: 1 (RN2); ALU card: 1 (RN1); multiplier card: 1 (RN1); divider card 1: 2 (RN1, RN2); divider card 2: 2 (RN1, RN2); BCD card: 2 (RN1, RN2); base board: 1 (RN4)"
+172,CL31B104KBCNNNC,Samsung Electro-Mechanics,Ceramic 100nF 50V X7R 1206 (need 156 + 16 spare),ALL 11 BOARDS (see note),"REG 7 each x2 (C1-C7); CLK/PC 10 (C5, C6, C8-C15); RAM 19 (C4-C22); ALU 10 (C1-C10); MUL 20 (C1-C20); DIV1 19 (C1-C19); DIV2 20 (C1-C20); CU1 12 (C1-C12); CU2 9 (C1-C9); BCD 17 (C1-C17); BASE 6 (C2-C7); +16 spare"
+10,C1206C103K5RACTU,KEMET,Ceramic 10nF 50V X7R 1206 (need 1 + 9 spare),CLK/PC 1,clock/PC card: 1 (C3); plus 9 spare
+10,CL31B102KBCNNNC,Samsung Electro-Mechanics,Ceramic 1nF 50V X7R 1206 (need 1 + 9 spare),RAM 1,RAM card: 1 (C3); plus 9 spare
+10,C3216X7R1E105K085AA,TDK,Ceramic 1uF 25V X7R 1206 (need 4 + 6 spare),"CLK/PC 2, RAM 2","clock/PC card: 2 (C1, C4); RAM card: 2 (C1, C2); plus 6 spare"
+16,CL31A106KAHNFNE,Samsung Electro-Mechanics,Ceramic 10uF 25V X5R 1206 (need 14 + 2 spare),ALL 11 BOARDS (see note),"REG 1 each x2 (C8); CLK/PC 3 (C2, C7, C16); RAM 1 (C23); ALU 1 (C11); MUL 1 (C21); DIV1 1 (C20); DIV2 1 (C21); CU1 1 (C13); CU2 1 (C10); BCD 1 (C18); BASE 1 (C8); +2 spare"
+1,ECA-1AM471,Panasonic,"Electrolytic 470uF 10V, 8 mm dia, 3.5 mm pitch",BASE 1,base board: 1 (C1)
+1,PT10MV10-104A2020-S,Amphenol Piher,Trimmer 100k vertical 10 mm (clock speed),BASE 1,base board: 1 (RV1)
+1,MF-RHT100-0,Bourns,"PTC resettable fuse 1.0 A hold, radial",BASE 1,base board: 1 (F1)
+76,BAT43W_R1_00001,Panjit International Inc.,"Schottky diode 30V 200mA, SOD-123 (BAT43W) (need 69 + 7 spare)","CU1 42, CU2 27",control card 1: 42 (D5-D46); control card 2: 27 (D1-D27); plus 7 spare
+3,SC39-11EWA,Kingbright,"7-segment 0.39in red, common cathode (alt: SC39-11SURKWA)",BASE 3,base board: 3 (DS1-DS3)
+1,USB-B1HSW6,On Shore Technology,"USB-B receptacle, through hole",BASE 1,base board: 1 (J1)
+5,OS102011MS2QN1,C&K,"Slide switch SPDT, through hole",BASE 5,"base board: 5 (SW1, SW3-SW5, SW9)"
+4,B3F-1000,Omron,"Tactile switch 6 mm, through hole",BASE 4,"base board: 4 (SW2, SW6, SW10, SW11)"
+1,206-4ST,CTS,"DIP switch 4-position, through hole",BASE 1,base board: 1 (SW7)
+1,206-8ST,CTS,"DIP switch 8-position, through hole",BASE 1,base board: 1 (SW8)
