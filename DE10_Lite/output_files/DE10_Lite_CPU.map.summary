@@ -1,0 +1,16 @@
+Analysis & Synthesis Status : Successful - Sun Dec  6 08:21:23 2026
+Quartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+Revision Name : DE10_Lite_CPU
+Top-level Entity Name : DE10_Lite_CPU
+Family : MAX 10
+Total logic elements : 3,050
+    Total combinational functions : 3,023
+    Dedicated logic registers : 220
+Total registers : 220
+Total pins : 71
+Total virtual pins : 0
+Total memory bits : 512
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0
+UFM blocks : 0
+ADC blocks : 0

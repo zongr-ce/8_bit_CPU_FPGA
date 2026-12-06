@@ -1,0 +1,95 @@
+-- cpu_programs.mif - sample programs for the 8-bit CPU on the DE10-Lite.
+--
+-- Four 16-byte programs. Address = slot*16 + RAM address. The program in
+-- slot SW7-SW6 is copied into the CPU's RAM at power-up and whenever KEY0 is
+-- held for 1.5 s. Each byte is [opcode(7..4) | address/value(3..0)].
+--
+-- Instruction set (decoded by cpu/Op_Code.bdf):
+--   0000 NOP   (no reset step: takes all 16 microsteps)
+--   0001 LDA a   A = RAM[a]
+--   0010 ADD a   A = A + RAM[a]   (B = RAM[a]; flags written)
+--   0011 SUB a   A = A - RAM[a]   (B = RAM[a]; flags written)
+--   0100 STA a   RAM[a] = A
+--   0101 LDI n   A = n (0..15) - but see the note below: on the FPGA the
+--                upper 4 bits come out as 1, so these programs use LDA
+--   0110 JMC a   jump to a if carry flag   (not taken: 16 microsteps)
+--   0111 JMZ a   jump to a if zero flag    (not taken: 16 microsteps)
+--   1000 MUL a   A = A x RAM[a], low 8 bits (B = RAM[a]; flags not written)
+--   1001 DIV a   A = A / RAM[a], rounded down; A / 0 = 255 (B = RAM[a])
+--   1010 MOD a   A = A mod RAM[a]; A mod 0 = A (B = RAM[a])
+--   1110 OUT     OUT register = A (shown in decimal on HEX2-HEX0)
+--   1111 HLT     stop the CPU clock (KEY0 restarts the program)
+--   1011-1101    not decoded (act as NOP)
+--
+-- Flag timing in this CPU: the flag register is written on the same clock
+-- edge that loads B, so after ADD/SUB the flags describe
+-- A +/- (B from the previous ADD/SUB), not the new operand. The programs
+-- below are written with that in mind.
+--
+-- LDI on the FPGA: during LDI only the instruction register drives the bus,
+-- and only bits 0-3. Nothing drives bits 4-7 (a breadboard build would need
+-- pull-down resistors there). Quartus treats an undriven internal bus as
+-- "don't care", and this build reads those bits as 1, so LDI n loads
+-- 0xF0 + n. To load a constant, keep it in a RAM byte and use LDA.
+--
+-- To change a program: edit this file, then in Quartus run
+-- Processing > Update Memory Initialization File, then Processing > Start >
+-- Start Assembler (no full recompile needed), and reprogram the board.
+
+WIDTH=8;
+DEPTH=64;
+
+ADDRESS_RADIX=UNS;
+DATA_RADIX=HEX;
+
+CONTENT BEGIN
+    -- Slot 0 (SW7-6 = 00, loaded at power-up): count 0, 1, 2 ... 255, 0 ...
+    0  : E0;   -- 0: OUT          show A
+    1  : 2F;   -- 1: ADD 15       A = A + 1
+    2  : 3E;   -- 2: SUB 14       A = A - 0 (A unchanged); carry = (A != 0)
+    3  : 60;   -- 3: JMC 0        loop, except right after the 255 -> 0 wrap
+    4  : 3E;   -- 4: SUB 14       0 - 0: carry = 1
+    5  : 60;   -- 5: JMC 0        back to the top
+    [6..13] : 00;
+    14 : 00;   -- constant 0
+    15 : 01;   -- constant 1
+
+    -- Slot 1 (SW7-6 = 01): doubling 1, 2, 4, 8 ... 128, then restart
+    16 : 1D;   -- 0: LDA 13       A = 1
+    17 : E0;   -- 1: OUT          show A
+    18 : 4F;   -- 2: STA 15       RAM[15] = A
+    19 : 2F;   -- 3: ADD 15       A = A + A
+    20 : 3E;   -- 4: SUB 14       A - 0: carry = 0 only when A overflowed to 0
+    21 : 61;   -- 5: JMC 1        keep doubling
+    22 : 3E;   -- 6: SUB 14       0 - 0: zero = 1
+    23 : 70;   -- 7: JMZ 0        restart at 1
+    [24..28] : 00;
+    29 : 01;   -- constant 1 (at 13)
+    30 : 00;   -- constant 0
+    31 : 00;   -- scratch (A is stored here)
+
+    -- Slot 2 (SW7-6 = 10): count down 10, 9 ... 1, 0, then restart
+    32 : 1E;   -- 0: LDA 14       A = 10
+    33 : E0;   -- 1: OUT          show A
+    34 : 3F;   -- 2: SUB 15       A = A - 1
+    35 : 75;   -- 3: JMZ 5        reached 0?
+    36 : 61;   -- 4: JMC 1        no: show the next value
+    37 : E0;   -- 5: OUT          show 0
+    38 : 60;   -- 6: JMC 0        restart from 10
+    [39..45] : 00;
+    46 : 0A;   -- constant 10 (at 14)
+    47 : 01;   -- constant 1
+
+    -- Slot 3 (SW7-6 = 11): the demo from the original documentation (part 2):
+    -- LDA 15, OUT, ADD 14, OUT with RAM[15] = 20 and RAM[14] = 23.
+    -- Shows 20, then 43, and repeats (the data bytes at 14-15 also run as
+    -- instructions when the PC wraps around: LDA 7, LDA 4).
+    48 : 00;   -- 0: NOP
+    49 : 1F;   -- 1: LDA 15       A = 20
+    50 : E0;   -- 2: OUT          show 20
+    51 : 2E;   -- 3: ADD 14       A = 20 + 23
+    52 : E0;   -- 4: OUT          show 43
+    [53..61] : 00;
+    62 : 17;   -- 23
+    63 : 14;   -- 20
+END;
