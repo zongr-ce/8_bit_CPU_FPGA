@@ -1541,14 +1541,6 @@ applicable agreement for further details.
 	)
 )
 (connector
-	(pt 1184 88)
-	(pt 1224 88)
-)
-(connector
-	(pt 640 80)
-	(pt 808 80)
-)
-(connector
 	(pt 808 80)
 	(pt 808 104)
 )
@@ -1565,16 +1557,8 @@ applicable agreement for further details.
 	(pt 1120 56)
 )
 (connector
-	(pt 1184 232)
-	(pt 1224 232)
-)
-(connector
 	(pt 864 232)
 	(pt 824 232)
-)
-(connector
-	(pt 640 224)
-	(pt 808 224)
 )
 (connector
 	(pt 808 224)
@@ -1597,16 +1581,8 @@ applicable agreement for further details.
 	(pt 824 232)
 )
 (connector
-	(pt 1184 376)
-	(pt 1224 376)
-)
-(connector
 	(pt 864 376)
 	(pt 824 376)
-)
-(connector
-	(pt 640 368)
-	(pt 808 368)
 )
 (connector
 	(pt 808 368)
@@ -1629,10 +1605,6 @@ applicable agreement for further details.
 	(pt 824 520)
 )
 (connector
-	(pt 640 512)
-	(pt 808 512)
-)
-(connector
 	(pt 808 512)
 	(pt 808 536)
 )
@@ -1649,20 +1621,8 @@ applicable agreement for further details.
 	(pt 1120 488)
 )
 (connector
-	(pt 1184 520)
-	(pt 1224 520)
-)
-(connector
-	(pt 1184 664)
-	(pt 1224 664)
-)
-(connector
 	(pt 864 664)
 	(pt 824 664)
-)
-(connector
-	(pt 640 656)
-	(pt 808 656)
 )
 (connector
 	(pt 808 656)
@@ -1681,16 +1641,8 @@ applicable agreement for further details.
 	(pt 1120 632)
 )
 (connector
-	(pt 1184 808)
-	(pt 1224 808)
-)
-(connector
 	(pt 864 808)
 	(pt 824 808)
-)
-(connector
-	(pt 640 800)
-	(pt 808 800)
 )
 (connector
 	(pt 808 800)
@@ -1709,16 +1661,8 @@ applicable agreement for further details.
 	(pt 1120 776)
 )
 (connector
-	(pt 1184 952)
-	(pt 1224 952)
-)
-(connector
 	(pt 864 952)
 	(pt 824 952)
-)
-(connector
-	(pt 640 944)
-	(pt 808 944)
 )
 (connector
 	(pt 808 944)
@@ -1737,16 +1681,8 @@ applicable agreement for further details.
 	(pt 1120 920)
 )
 (connector
-	(pt 1184 1096)
-	(pt 1224 1096)
-)
-(connector
 	(pt 864 1096)
 	(pt 824 1096)
-)
-(connector
-	(pt 640 1088)
-	(pt 808 1088)
 )
 (connector
 	(pt 808 1088)
@@ -2109,56 +2045,28 @@ applicable agreement for further details.
 	(pt 504 112)
 )
 (connector
-	(pt 464 272)
-	(pt 544 272)
-)
-(connector
 	(pt 544 256)
 	(pt 504 256)
-)
-(connector
-	(pt 464 416)
-	(pt 544 416)
 )
 (connector
 	(pt 544 400)
 	(pt 504 400)
 )
 (connector
-	(pt 464 560)
-	(pt 544 560)
-)
-(connector
 	(pt 544 544)
 	(pt 504 544)
-)
-(connector
-	(pt 464 704)
-	(pt 544 704)
 )
 (connector
 	(pt 544 688)
 	(pt 504 688)
 )
 (connector
-	(pt 464 848)
-	(pt 544 848)
-)
-(connector
 	(pt 544 832)
 	(pt 504 832)
 )
 (connector
-	(pt 464 992)
-	(pt 544 992)
-)
-(connector
 	(pt 544 976)
 	(pt 504 976)
-)
-(connector
-	(pt 464 1136)
-	(pt 544 1136)
 )
 (connector
 	(pt 544 1120)
@@ -2236,10 +2144,6 @@ applicable agreement for further details.
 	(pt 504 32)
 	(pt 832 32)
 )
-(connector
-	(pt 456 128)
-	(pt 544 128)
-)
 (junction (pt 1120 56))
 (junction (pt 1120 200))
 (junction (pt 1120 344))
@@ -2271,3 +2175,901 @@ applicable agreement for further details.
 (junction (pt 504 832))
 (junction (pt 504 976))
 (junction (pt 504 32))
+(symbol
+	(rect 640 1280 784 1648)
+	(text "MulDiv" (rect 5 0 47 14)(font "Arial" (font_size 8)))
+	(text "inst41" (rect 8 352 25 364)(font "Arial" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "A1" (rect 0 0 14 14)(font "Arial" (font_size 8)))
+		(text "A1" (rect 21 27 35 41)(font "Arial" (font_size 8)))
+		(line (pt 0 32)(pt 16 32)(line_width 1))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "A2" (rect 0 0 14 14)(font "Arial" (font_size 8)))
+		(text "A2" (rect 21 43 35 57)(font "Arial" (font_size 8)))
+		(line (pt 0 48)(pt 16 48)(line_width 1))
+	)
+	(port
+		(pt 0 64)
+		(input)
+		(text "A3" (rect 0 0 14 14)(font "Arial" (font_size 8)))
+		(text "A3" (rect 21 59 35 73)(font "Arial" (font_size 8)))
+		(line (pt 0 64)(pt 16 64)(line_width 1))
+	)
+	(port
+		(pt 0 80)
+		(input)
+		(text "A4" (rect 0 0 14 14)(font "Arial" (font_size 8)))
+		(text "A4" (rect 21 75 35 89)(font "Arial" (font_size 8)))
+		(line (pt 0 80)(pt 16 80)(line_width 1))
+	)
+	(port
+		(pt 0 96)
+		(input)
+		(text "A5" (rect 0 0 14 14)(font "Arial" (font_size 8)))
+		(text "A5" (rect 21 91 35 105)(font "Arial" (font_size 8)))
+		(line (pt 0 96)(pt 16 96)(line_width 1))
+	)
+	(port
+		(pt 0 112)
+		(input)
+		(text "A6" (rect 0 0 14 14)(font "Arial" (font_size 8)))
+		(text "A6" (rect 21 107 35 121)(font "Arial" (font_size 8)))
+		(line (pt 0 112)(pt 16 112)(line_width 1))
+	)
+	(port
+		(pt 0 128)
+		(input)
+		(text "A7" (rect 0 0 14 14)(font "Arial" (font_size 8)))
+		(text "A7" (rect 21 123 35 137)(font "Arial" (font_size 8)))
+		(line (pt 0 128)(pt 16 128)(line_width 1))
+	)
+	(port
+		(pt 0 144)
+		(input)
+		(text "A8" (rect 0 0 14 14)(font "Arial" (font_size 8)))
+		(text "A8" (rect 21 139 35 153)(font "Arial" (font_size 8)))
+		(line (pt 0 144)(pt 16 144)(line_width 1))
+	)
+	(port
+		(pt 0 176)
+		(input)
+		(text "B1" (rect 0 0 14 14)(font "Arial" (font_size 8)))
+		(text "B1" (rect 21 171 35 185)(font "Arial" (font_size 8)))
+		(line (pt 0 176)(pt 16 176)(line_width 1))
+	)
+	(port
+		(pt 0 192)
+		(input)
+		(text "B2" (rect 0 0 14 14)(font "Arial" (font_size 8)))
+		(text "B2" (rect 21 187 35 201)(font "Arial" (font_size 8)))
+		(line (pt 0 192)(pt 16 192)(line_width 1))
+	)
+	(port
+		(pt 0 208)
+		(input)
+		(text "B3" (rect 0 0 14 14)(font "Arial" (font_size 8)))
+		(text "B3" (rect 21 203 35 217)(font "Arial" (font_size 8)))
+		(line (pt 0 208)(pt 16 208)(line_width 1))
+	)
+	(port
+		(pt 0 224)
+		(input)
+		(text "B4" (rect 0 0 14 14)(font "Arial" (font_size 8)))
+		(text "B4" (rect 21 219 35 233)(font "Arial" (font_size 8)))
+		(line (pt 0 224)(pt 16 224)(line_width 1))
+	)
+	(port
+		(pt 0 240)
+		(input)
+		(text "B5" (rect 0 0 14 14)(font "Arial" (font_size 8)))
+		(text "B5" (rect 21 235 35 249)(font "Arial" (font_size 8)))
+		(line (pt 0 240)(pt 16 240)(line_width 1))
+	)
+	(port
+		(pt 0 256)
+		(input)
+		(text "B6" (rect 0 0 14 14)(font "Arial" (font_size 8)))
+		(text "B6" (rect 21 251 35 265)(font "Arial" (font_size 8)))
+		(line (pt 0 256)(pt 16 256)(line_width 1))
+	)
+	(port
+		(pt 0 272)
+		(input)
+		(text "B7" (rect 0 0 14 14)(font "Arial" (font_size 8)))
+		(text "B7" (rect 21 267 35 281)(font "Arial" (font_size 8)))
+		(line (pt 0 272)(pt 16 272)(line_width 1))
+	)
+	(port
+		(pt 0 288)
+		(input)
+		(text "B8" (rect 0 0 14 14)(font "Arial" (font_size 8)))
+		(text "B8" (rect 21 283 35 297)(font "Arial" (font_size 8)))
+		(line (pt 0 288)(pt 16 288)(line_width 1))
+	)
+	(port
+		(pt 0 320)
+		(input)
+		(text "MD_MUL" (rect 0 0 42 14)(font "Arial" (font_size 8)))
+		(text "MD_MUL" (rect 21 315 63 329)(font "Arial" (font_size 8)))
+		(line (pt 0 320)(pt 16 320)(line_width 1))
+	)
+	(port
+		(pt 0 336)
+		(input)
+		(text "MD_DIV" (rect 0 0 42 14)(font "Arial" (font_size 8)))
+		(text "MD_DIV" (rect 21 331 63 345)(font "Arial" (font_size 8)))
+		(line (pt 0 336)(pt 16 336)(line_width 1))
+	)
+	(port
+		(pt 144 32)
+		(output)
+		(text "D1" (rect 0 0 14 14)(font "Arial" (font_size 8)))
+		(text "D1" (rect 109 27 123 41)(font "Arial" (font_size 8)))
+		(line (pt 144 32)(pt 128 32)(line_width 1))
+	)
+	(port
+		(pt 144 48)
+		(output)
+		(text "D2" (rect 0 0 14 14)(font "Arial" (font_size 8)))
+		(text "D2" (rect 109 43 123 57)(font "Arial" (font_size 8)))
+		(line (pt 144 48)(pt 128 48)(line_width 1))
+	)
+	(port
+		(pt 144 64)
+		(output)
+		(text "D3" (rect 0 0 14 14)(font "Arial" (font_size 8)))
+		(text "D3" (rect 109 59 123 73)(font "Arial" (font_size 8)))
+		(line (pt 144 64)(pt 128 64)(line_width 1))
+	)
+	(port
+		(pt 144 80)
+		(output)
+		(text "D4" (rect 0 0 14 14)(font "Arial" (font_size 8)))
+		(text "D4" (rect 109 75 123 89)(font "Arial" (font_size 8)))
+		(line (pt 144 80)(pt 128 80)(line_width 1))
+	)
+	(port
+		(pt 144 96)
+		(output)
+		(text "D5" (rect 0 0 14 14)(font "Arial" (font_size 8)))
+		(text "D5" (rect 109 91 123 105)(font "Arial" (font_size 8)))
+		(line (pt 144 96)(pt 128 96)(line_width 1))
+	)
+	(port
+		(pt 144 112)
+		(output)
+		(text "D6" (rect 0 0 14 14)(font "Arial" (font_size 8)))
+		(text "D6" (rect 109 107 123 121)(font "Arial" (font_size 8)))
+		(line (pt 144 112)(pt 128 112)(line_width 1))
+	)
+	(port
+		(pt 144 128)
+		(output)
+		(text "D7" (rect 0 0 14 14)(font "Arial" (font_size 8)))
+		(text "D7" (rect 109 123 123 137)(font "Arial" (font_size 8)))
+		(line (pt 144 128)(pt 128 128)(line_width 1))
+	)
+	(port
+		(pt 144 144)
+		(output)
+		(text "D8" (rect 0 0 14 14)(font "Arial" (font_size 8)))
+		(text "D8" (rect 109 139 123 153)(font "Arial" (font_size 8)))
+		(line (pt 144 144)(pt 128 144)(line_width 1))
+	)
+	(drawing
+		(rectangle (rect 16 16 128 352)(line_width 1))
+	)
+)
+(pin
+	(input)
+	(rect 296 1592 464 1608)
+	(text "INPUT" (rect 133 6 161 16)(font "Arial" (font_size 6)))
+	(text "MD_MUL" (rect 5 4 49 16)(font "Arial" ))
+	(pt 168 8)
+	(drawing
+		(line (pt 92 4)(pt 117 4))
+		(line (pt 92 12)(pt 117 12))
+		(line (pt 121 8)(pt 168 8))
+		(line (pt 92 4)(pt 92 12))
+		(line (pt 117 12)(pt 121 8))
+		(line (pt 117 4)(pt 121 8))
+	)
+	(flipx)
+	(text "GND" (rect 136 -1 157 9)(font "Arial" (font_size 6)))
+)
+(pin
+	(input)
+	(rect 296 1608 464 1624)
+	(text "INPUT" (rect 133 6 161 16)(font "Arial" (font_size 6)))
+	(text "MD_DIV" (rect 5 4 49 16)(font "Arial" ))
+	(pt 168 8)
+	(drawing
+		(line (pt 92 4)(pt 117 4))
+		(line (pt 92 12)(pt 117 12))
+		(line (pt 121 8)(pt 168 8))
+		(line (pt 92 4)(pt 92 12))
+		(line (pt 117 12)(pt 121 8))
+		(line (pt 117 4)(pt 121 8))
+	)
+	(flipx)
+	(text "GND" (rect 136 -1 157 9)(font "Arial" (font_size 6)))
+)
+(connector
+	(pt 1184 88)
+	(pt 1200 88)
+)
+(connector
+	(pt 1200 88)
+	(pt 1224 88)
+)
+(connector
+	(pt 640 80)
+	(pt 712 80)
+)
+(connector
+	(pt 712 80)
+	(pt 808 80)
+)
+(connector
+	(pt 1184 232)
+	(pt 1200 232)
+)
+(connector
+	(pt 1200 232)
+	(pt 1224 232)
+)
+(connector
+	(pt 640 224)
+	(pt 704 224)
+)
+(connector
+	(pt 704 224)
+	(pt 808 224)
+)
+(connector
+	(pt 1184 376)
+	(pt 1200 376)
+)
+(connector
+	(pt 1200 376)
+	(pt 1224 376)
+)
+(connector
+	(pt 640 368)
+	(pt 696 368)
+)
+(connector
+	(pt 696 368)
+	(pt 808 368)
+)
+(connector
+	(pt 640 512)
+	(pt 688 512)
+)
+(connector
+	(pt 688 512)
+	(pt 808 512)
+)
+(connector
+	(pt 1184 520)
+	(pt 1200 520)
+)
+(connector
+	(pt 1200 520)
+	(pt 1224 520)
+)
+(connector
+	(pt 1184 664)
+	(pt 1200 664)
+)
+(connector
+	(pt 1200 664)
+	(pt 1224 664)
+)
+(connector
+	(pt 640 656)
+	(pt 680 656)
+)
+(connector
+	(pt 680 656)
+	(pt 808 656)
+)
+(connector
+	(pt 1184 808)
+	(pt 1200 808)
+)
+(connector
+	(pt 1200 808)
+	(pt 1224 808)
+)
+(connector
+	(pt 640 800)
+	(pt 672 800)
+)
+(connector
+	(pt 672 800)
+	(pt 808 800)
+)
+(connector
+	(pt 1184 952)
+	(pt 1200 952)
+)
+(connector
+	(pt 1200 952)
+	(pt 1224 952)
+)
+(connector
+	(pt 640 944)
+	(pt 664 944)
+)
+(connector
+	(pt 664 944)
+	(pt 808 944)
+)
+(connector
+	(pt 1184 1096)
+	(pt 1200 1096)
+)
+(connector
+	(pt 1200 1096)
+	(pt 1224 1096)
+)
+(connector
+	(pt 640 1088)
+	(pt 656 1088)
+)
+(connector
+	(pt 656 1088)
+	(pt 808 1088)
+)
+(connector
+	(pt 464 272)
+	(pt 472 272)
+)
+(connector
+	(pt 472 272)
+	(pt 544 272)
+)
+(connector
+	(pt 464 416)
+	(pt 472 416)
+)
+(connector
+	(pt 472 416)
+	(pt 544 416)
+)
+(connector
+	(pt 464 560)
+	(pt 472 560)
+)
+(connector
+	(pt 472 560)
+	(pt 544 560)
+)
+(connector
+	(pt 464 704)
+	(pt 472 704)
+)
+(connector
+	(pt 472 704)
+	(pt 544 704)
+)
+(connector
+	(pt 464 848)
+	(pt 472 848)
+)
+(connector
+	(pt 472 848)
+	(pt 544 848)
+)
+(connector
+	(pt 464 992)
+	(pt 472 992)
+)
+(connector
+	(pt 472 992)
+	(pt 544 992)
+)
+(connector
+	(pt 464 1136)
+	(pt 472 1136)
+)
+(connector
+	(pt 472 1136)
+	(pt 544 1136)
+)
+(connector
+	(pt 456 128)
+	(pt 472 128)
+)
+(connector
+	(pt 472 128)
+	(pt 544 128)
+)
+(connector
+	(pt 760 736)
+	(pt 760 1240)
+)
+(connector
+	(pt 760 736)
+	(pt 1200 736)
+)
+(connector
+	(pt 760 1240)
+	(pt 848 1240)
+)
+(connector
+	(pt 784 1376)
+	(pt 848 1376)
+)
+(connector
+	(pt 848 1240)
+	(pt 848 1376)
+)
+(connector
+	(pt 1200 664)
+	(pt 1200 736)
+)
+(junction (pt 1200 664))
+(connector
+	(pt 784 1168)
+	(pt 784 1216)
+)
+(connector
+	(pt 784 1168)
+	(pt 1200 1168)
+)
+(connector
+	(pt 784 1216)
+	(pt 872 1216)
+)
+(connector
+	(pt 784 1424)
+	(pt 872 1424)
+)
+(connector
+	(pt 872 1216)
+	(pt 872 1424)
+)
+(connector
+	(pt 1200 1096)
+	(pt 1200 1168)
+)
+(junction (pt 1200 1096))
+(connector
+	(pt 232 872)
+	(pt 232 1536)
+)
+(connector
+	(pt 232 872)
+	(pt 472 872)
+)
+(connector
+	(pt 232 1536)
+	(pt 640 1536)
+)
+(connector
+	(pt 472 848)
+	(pt 472 872)
+)
+(junction (pt 472 848))
+(connector
+	(pt 224 1016)
+	(pt 224 1552)
+)
+(connector
+	(pt 224 1016)
+	(pt 472 1016)
+)
+(connector
+	(pt 224 1552)
+	(pt 640 1552)
+)
+(connector
+	(pt 472 992)
+	(pt 472 1016)
+)
+(junction (pt 472 992))
+(connector
+	(pt 744 448)
+	(pt 744 1256)
+)
+(connector
+	(pt 744 448)
+	(pt 1200 448)
+)
+(connector
+	(pt 744 1256)
+	(pt 832 1256)
+)
+(connector
+	(pt 784 1344)
+	(pt 832 1344)
+)
+(connector
+	(pt 832 1256)
+	(pt 832 1344)
+)
+(connector
+	(pt 1200 376)
+	(pt 1200 448)
+)
+(junction (pt 1200 376))
+(connector
+	(pt 568 1224)
+	(pt 568 1408)
+)
+(connector
+	(pt 568 1224)
+	(pt 664 1224)
+)
+(connector
+	(pt 568 1408)
+	(pt 640 1408)
+)
+(connector
+	(pt 664 944)
+	(pt 664 1224)
+)
+(junction (pt 664 944))
+(connector
+	(pt 600 1256)
+	(pt 600 1344)
+)
+(connector
+	(pt 600 1256)
+	(pt 696 1256)
+)
+(connector
+	(pt 600 1344)
+	(pt 640 1344)
+)
+(connector
+	(pt 696 368)
+	(pt 696 1256)
+)
+(junction (pt 696 368))
+(connector
+	(pt 464 1600)
+	(pt 640 1600)
+)
+(connector
+	(pt 464 1616)
+	(pt 640 1616)
+)
+(connector
+	(pt 768 880)
+	(pt 768 1232)
+)
+(connector
+	(pt 768 880)
+	(pt 1200 880)
+)
+(connector
+	(pt 768 1232)
+	(pt 856 1232)
+)
+(connector
+	(pt 784 1392)
+	(pt 856 1392)
+)
+(connector
+	(pt 856 1232)
+	(pt 856 1392)
+)
+(connector
+	(pt 1200 808)
+	(pt 1200 880)
+)
+(junction (pt 1200 808))
+(connector
+	(pt 608 1264)
+	(pt 608 1328)
+)
+(connector
+	(pt 608 1264)
+	(pt 704 1264)
+)
+(connector
+	(pt 608 1328)
+	(pt 640 1328)
+)
+(connector
+	(pt 704 224)
+	(pt 704 1264)
+)
+(junction (pt 704 224))
+(connector
+	(pt 584 1240)
+	(pt 584 1376)
+)
+(connector
+	(pt 584 1240)
+	(pt 680 1240)
+)
+(connector
+	(pt 584 1376)
+	(pt 640 1376)
+)
+(connector
+	(pt 680 656)
+	(pt 680 1240)
+)
+(junction (pt 680 656))
+(connector
+	(pt 560 1216)
+	(pt 560 1424)
+)
+(connector
+	(pt 560 1216)
+	(pt 656 1216)
+)
+(connector
+	(pt 560 1424)
+	(pt 640 1424)
+)
+(connector
+	(pt 656 1088)
+	(pt 656 1216)
+)
+(junction (pt 656 1088))
+(connector
+	(pt 616 1272)
+	(pt 616 1312)
+)
+(connector
+	(pt 616 1272)
+	(pt 712 1272)
+)
+(connector
+	(pt 616 1312)
+	(pt 640 1312)
+)
+(connector
+	(pt 712 80)
+	(pt 712 1272)
+)
+(junction (pt 712 80))
+(connector
+	(pt 264 296)
+	(pt 264 1472)
+)
+(connector
+	(pt 264 296)
+	(pt 472 296)
+)
+(connector
+	(pt 264 1472)
+	(pt 640 1472)
+)
+(connector
+	(pt 472 272)
+	(pt 472 296)
+)
+(junction (pt 472 272))
+(connector
+	(pt 256 440)
+	(pt 256 1488)
+)
+(connector
+	(pt 256 440)
+	(pt 472 440)
+)
+(connector
+	(pt 256 1488)
+	(pt 640 1488)
+)
+(connector
+	(pt 472 416)
+	(pt 472 440)
+)
+(junction (pt 472 416))
+(connector
+	(pt 248 584)
+	(pt 248 1504)
+)
+(connector
+	(pt 248 584)
+	(pt 472 584)
+)
+(connector
+	(pt 248 1504)
+	(pt 640 1504)
+)
+(connector
+	(pt 472 560)
+	(pt 472 584)
+)
+(junction (pt 472 560))
+(connector
+	(pt 216 1160)
+	(pt 216 1568)
+)
+(connector
+	(pt 216 1160)
+	(pt 472 1160)
+)
+(connector
+	(pt 216 1568)
+	(pt 640 1568)
+)
+(connector
+	(pt 472 1136)
+	(pt 472 1160)
+)
+(junction (pt 472 1136))
+(connector
+	(pt 736 304)
+	(pt 736 1264)
+)
+(connector
+	(pt 736 304)
+	(pt 1200 304)
+)
+(connector
+	(pt 736 1264)
+	(pt 824 1264)
+)
+(connector
+	(pt 784 1328)
+	(pt 824 1328)
+)
+(connector
+	(pt 824 1264)
+	(pt 824 1328)
+)
+(connector
+	(pt 1200 232)
+	(pt 1200 304)
+)
+(junction (pt 1200 232))
+(connector
+	(pt 240 728)
+	(pt 240 1520)
+)
+(connector
+	(pt 240 728)
+	(pt 472 728)
+)
+(connector
+	(pt 240 1520)
+	(pt 640 1520)
+)
+(connector
+	(pt 472 704)
+	(pt 472 728)
+)
+(junction (pt 472 704))
+(connector
+	(pt 752 592)
+	(pt 752 1248)
+)
+(connector
+	(pt 752 592)
+	(pt 1200 592)
+)
+(connector
+	(pt 752 1248)
+	(pt 840 1248)
+)
+(connector
+	(pt 784 1360)
+	(pt 840 1360)
+)
+(connector
+	(pt 840 1248)
+	(pt 840 1360)
+)
+(connector
+	(pt 1200 520)
+	(pt 1200 592)
+)
+(junction (pt 1200 520))
+(connector
+	(pt 728 160)
+	(pt 728 1272)
+)
+(connector
+	(pt 728 160)
+	(pt 1200 160)
+)
+(connector
+	(pt 728 1272)
+	(pt 816 1272)
+)
+(connector
+	(pt 784 1312)
+	(pt 816 1312)
+)
+(connector
+	(pt 816 1272)
+	(pt 816 1312)
+)
+(connector
+	(pt 1200 88)
+	(pt 1200 160)
+)
+(junction (pt 1200 88))
+(connector
+	(pt 576 1232)
+	(pt 576 1392)
+)
+(connector
+	(pt 576 1232)
+	(pt 672 1232)
+)
+(connector
+	(pt 576 1392)
+	(pt 640 1392)
+)
+(connector
+	(pt 672 800)
+	(pt 672 1232)
+)
+(junction (pt 672 800))
+(connector
+	(pt 592 1248)
+	(pt 592 1360)
+)
+(connector
+	(pt 592 1248)
+	(pt 688 1248)
+)
+(connector
+	(pt 592 1360)
+	(pt 640 1360)
+)
+(connector
+	(pt 688 512)
+	(pt 688 1248)
+)
+(junction (pt 688 512))
+(connector
+	(pt 776 1024)
+	(pt 776 1224)
+)
+(connector
+	(pt 776 1024)
+	(pt 1200 1024)
+)
+(connector
+	(pt 776 1224)
+	(pt 864 1224)
+)
+(connector
+	(pt 784 1408)
+	(pt 864 1408)
+)
+(connector
+	(pt 864 1224)
+	(pt 864 1408)
+)
+(connector
+	(pt 1200 952)
+	(pt 1200 1024)
+)
+(junction (pt 1200 952))
+(connector
+	(pt 272 152)
+	(pt 272 1456)
+)
+(connector
+	(pt 272 152)
+	(pt 472 152)
+)
+(connector
+	(pt 272 1456)
+	(pt 640 1456)
+)
+(connector
+	(pt 472 128)
+	(pt 472 152)
+)
+(junction (pt 472 128))
+(text "MUL / DIV / MOD (added Dec 2026): MulDiv takes the same A and B as the adder (B before the subtract XOR) and drives D1-D8 through tri-states, like the adder," (rect 296 1664 1238 1678)(font "Arial" (font_size 8)))
+(text "when MD_MUL or MD_DIV is 1.  MD_MUL alone: A x B.  MD_DIV alone: A / B.  Both: A mod B." (rect 296 1684 818 1698)(font "Arial" (font_size 8)))

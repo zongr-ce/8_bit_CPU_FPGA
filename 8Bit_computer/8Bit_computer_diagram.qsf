@@ -23,13 +23,19 @@
 # and any changes you make may be lost or overwritten.
 
 
-set_global_assignment -name FAMILY "Cyclone III"
-set_global_assignment -name DEVICE Auto
+set_global_assignment -name FAMILY "Cyclone II"
+set_global_assignment -name DEVICE EP2C35F672C6
 set_global_assignment -name TOP_LEVEL_ENTITY 8Bit_computer_diagram
 set_global_assignment -name ORIGINAL_QUARTUS_VERSION 7.2
 set_global_assignment -name PROJECT_CREATION_TIME_DATE "08:59:42  JULY 04, 2023"
-set_global_assignment -name LAST_QUARTUS_VERSION 13.1
+set_global_assignment -name LAST_QUARTUS_VERSION "13.0 SP1"
 set_global_assignment -name USE_GENERATED_PHYSICAL_CONSTRAINTS OFF -section_id eda_palace
+set_global_assignment -name MIN_CORE_JUNCTION_TEMP 0
+set_global_assignment -name MAX_CORE_JUNCTION_TEMP 85
+set_global_assignment -name DEVICE_FILTER_PIN_COUNT 672
+set_global_assignment -name STRATIX_DEVICE_IO_STANDARD "3.3-V LVTTL"
+
+# ---- Design files (only files that exist in this folder) ----
 set_global_assignment -name BDF_FILE 8Bit_computer_diagram.bdf
 set_global_assignment -name BDF_FILE Adder.bdf
 set_global_assignment -name BDF_FILE ALU.bdf
@@ -45,49 +51,147 @@ set_global_assignment -name BDF_FILE 7_seg_driver.bdf
 set_global_assignment -name BDF_FILE Dabble.bdf
 set_global_assignment -name BDF_FILE Double_Dabble.bdf
 set_global_assignment -name BDF_FILE 3_7segments_BCD_Display.bdf
-set_global_assignment -name VECTOR_WAVEFORM_FILE 8Bit_computer_diagram.vwf
 set_global_assignment -name BDF_FILE doubleDabble_test.bdf
 set_global_assignment -name BDF_FILE Garbage_bin.bdf
 set_global_assignment -name BDF_FILE 4bit_Adder.bdf
 set_global_assignment -name BDF_FILE Negate.bdf
-set_global_assignment -name BDF_FILE RAM_Cell.bdf
 set_global_assignment -name BDF_FILE RAM.bdf
 set_global_assignment -name BDF_FILE RAM_Cells.bdf
-set_global_assignment -name BDF_FILE RAM_MegaF.bdf
-set_global_assignment -name MIF_FILE RAM_7489.mif
-set_global_assignment -name VECTOR_WAVEFORM_FILE Waveform1.vwf
-set_global_assignment -name BDF_FILE RAM_7489.bdf
 set_global_assignment -name BDF_FILE RAM_7489_TEST.bdf
-set_global_assignment -name MIF_FILE 8Bit_computer_diagram.mif
-set_global_assignment -name SIMULATION_MODE FUNCTIONAL
-set_global_assignment -name VECTOR_WAVEFORM_FILE TEST_RAM_7489.vwf
-set_global_assignment -name INCREMENTAL_VECTOR_INPUT_SOURCE TEST_RAM_7489.vwf
-set_global_assignment -name MIF_FILE RAM_TEST.mif
 set_global_assignment -name BDF_FILE MicroInstructionCounter.bdf
 set_global_assignment -name BDF_FILE ProgramCounter.bdf
+set_global_assignment -name BDF_FILE ControlUnit.bdf
+set_global_assignment -name BDF_FILE Op_Code.bdf
+set_global_assignment -name BDF_FILE Multiplier.bdf
+set_global_assignment -name BDF_FILE Div_Stage.bdf
+set_global_assignment -name BDF_FILE Divider.bdf
+set_global_assignment -name BDF_FILE MulDiv.bdf
+set_global_assignment -name BDF_FILE Inverse_Bits.bdf
+set_global_assignment -name MIF_FILE RAM_7489.mif
+set_global_assignment -name MIF_FILE 8Bit_computer_diagram.mif
+set_global_assignment -name MIF_FILE RAM_TEST.mif
+set_global_assignment -name VECTOR_WAVEFORM_FILE 8Bit_computer_diagram.vwf
+set_global_assignment -name VECTOR_WAVEFORM_FILE TEST_RAM_7489.vwf
+set_global_assignment -name SIMULATION_MODE FUNCTIONAL
+set_global_assignment -name INCREMENTAL_VECTOR_INPUT_SOURCE TEST_RAM_7489.vwf
+
+# ---- Design partitions ----
 set_global_assignment -name PARTITION_NETLIST_TYPE SOURCE -section_id Top
+set_global_assignment -name PARTITION_FITTER_PRESERVATION_LEVEL PLACEMENT_AND_ROUTING -section_id Top
 set_global_assignment -name PARTITION_COLOR 2147039 -section_id Top
 set_global_assignment -name LL_ROOT_REGION ON -section_id "Root Region"
 set_global_assignment -name LL_MEMBER_STATE LOCKED -section_id "Root Region"
-set_global_assignment -name BDF_FILE ControlUnit.bdf
-set_global_assignment -name BDF_FILE Op_Code.bdf
-set_global_assignment -name PARTITION_FITTER_PRESERVATION_LEVEL PLACEMENT_AND_ROUTING -section_id Top
-set_global_assignment -name BDF_FILE NOT.bdf
-set_global_assignment -name BDF_FILE Inverse_Bits.bdf
-set_global_assignment -name STRATIX_DEVICE_IO_STANDARD "3.3-V LVTTL"
-set_global_assignment -name ENABLE_SIGNALTAP ON
-set_global_assignment -name USE_SIGNALTAP_FILE stp2.stp
-set_global_assignment -name SIGNALTAP_FILE stp1.stp
-set_global_assignment -name SIGNALTAP_FILE stp2.stp
-set_global_assignment -name CDF_FILE "../8Bit-Computer-master taken from the web/8 bit computer/output_files/Chain2.cdf"
-set_global_assignment -name CDF_FILE "../8Bit-Computer-master taken from the web/8 bit computer/output_files/Chain4.cdf"
-set_global_assignment -name CDF_FILE ../../../../OneDrive/Desktop/testing/output_files/Chain1.cdf
-set_global_assignment -name CDF_FILE ../../../../OneDrive/Desktop/testing/output_files/Chain2.cdf
 set_instance_assignment -name PARTITION_HIERARCHY root_partition -to | -section_id Top
-set_global_assignment -name MIN_CORE_JUNCTION_TEMP 0
-<<<<<<< HEAD
-set_global_assignment -name MAX_CORE_JUNCTION_TEMP 85
-=======
-set_global_assignment -name MAX_CORE_JUNCTION_TEMP 85
-set_global_assignment -name DEVICE_FILTER_PIN_COUNT 672
->>>>>>> 12e7291ad286e2bd1994eeea31c919f8ba772ea4
+
+# ---- DE2 pin assignments (restored from commit 0c24947, May 2024) ----
+set_location_assignment PIN_AB23 -to Hun_Seg_0
+set_location_assignment PIN_V22 -to Hun_Seg_1
+set_location_assignment PIN_AC25 -to Hun_Seg_2
+set_location_assignment PIN_AC26 -to Hun_Seg_3
+set_location_assignment PIN_AB26 -to Hun_Seg_4
+set_location_assignment PIN_AB25 -to Hun_Seg_5
+set_location_assignment PIN_Y24 -to Hun_Seg_6
+set_location_assignment PIN_AF10 -to One_Seg_0
+set_location_assignment PIN_AB12 -to One_Seg_1
+set_location_assignment PIN_AC12 -to One_Seg_2
+set_location_assignment PIN_AD11 -to One_Seg_3
+set_location_assignment PIN_AE11 -to One_Seg_4
+set_location_assignment PIN_V14 -to One_Seg_5
+set_location_assignment PIN_V13 -to One_Seg_6
+set_location_assignment PIN_V20 -to Ten_Seg_0
+set_location_assignment PIN_V21 -to Ten_Seg_1
+set_location_assignment PIN_W21 -to Ten_Seg_2
+set_location_assignment PIN_Y22 -to Ten_Seg_3
+set_location_assignment PIN_AA24 -to Ten_Seg_4
+set_location_assignment PIN_AA23 -to Ten_Seg_5
+set_location_assignment PIN_AB24 -to Ten_Seg_6
+set_location_assignment PIN_P23 -to CLEAR_PROGRAM
+set_location_assignment PIN_N25 -to CLK_swtich
+set_location_assignment PIN_P26 -to ext_CLK2
+set_location_assignment PIN_U3 -to MA1
+set_location_assignment PIN_U4 -to MA2
+set_location_assignment PIN_V1 -to MA3
+set_location_assignment PIN_V2 -to MA4
+set_location_assignment PIN_G26 -to Manual_Clk
+set_location_assignment PIN_N26 -to PROG
+set_location_assignment PIN_AC13 -to RAM1
+set_location_assignment PIN_C13 -to RAM2
+set_location_assignment PIN_B13 -to RAM3
+set_location_assignment PIN_A13 -to RAM4
+set_location_assignment PIN_N1 -to RAM5
+set_location_assignment PIN_P1 -to RAM6
+set_location_assignment PIN_P2 -to RAM7
+set_location_assignment PIN_T7 -to RAM8
+set_location_assignment PIN_P25 -to RAM_RE
+set_location_assignment PIN_T22 -to ADDR_2
+set_location_assignment PIN_T23 -to ADDR_3
+set_location_assignment PIN_T24 -to ADDR_4
+set_location_assignment PIN_K23 -to ALU_1
+set_location_assignment PIN_K24 -to ALU_2
+set_location_assignment PIN_L21 -to ALU_3
+set_location_assignment PIN_L20 -to ALU_4
+set_location_assignment PIN_J25 -to ALU_5
+set_location_assignment PIN_J26 -to ALU_6
+set_location_assignment PIN_L23 -to ALU_7
+set_location_assignment PIN_L24 -to ALU_8
+set_location_assignment PIN_K25 -to BUS_1
+set_location_assignment PIN_K26 -to BUS_2
+set_location_assignment PIN_M22 -to BUS_3
+set_location_assignment PIN_M23 -to BUS_4
+set_location_assignment PIN_M19 -to BUS_5
+set_location_assignment PIN_M20 -to BUS_6
+set_location_assignment PIN_N20 -to BUS_7
+set_location_assignment PIN_M21 -to BUS_8
+set_location_assignment PIN_V24 -to CLK
+set_location_assignment PIN_N24 -to Instrution_1
+set_location_assignment PIN_P24 -to Instrution_2
+set_location_assignment PIN_R25 -to Instrution_3
+set_location_assignment PIN_R24 -to Instrution_4
+set_location_assignment PIN_T25 -to Microcounter_1
+set_location_assignment PIN_T18 -to Microcounter_2
+set_location_assignment PIN_T21 -to Microcounter_3
+set_location_assignment PIN_T20 -to Microcounter_4
+set_location_assignment PIN_U26 -to PC_1
+set_location_assignment PIN_U25 -to PC_2
+set_location_assignment PIN_U23 -to PC_3
+set_location_assignment PIN_U24 -to PC_4
+set_location_assignment PIN_V23 -to PROG_LED
+set_location_assignment PIN_J23 -to RAM_LED_1
+set_location_assignment PIN_J24 -to RAM_LED_2
+set_location_assignment PIN_H25 -to RAM_LED_3
+set_location_assignment PIN_H26 -to RAM_LED_4
+set_location_assignment PIN_H19 -to RAM_LED_5
+set_location_assignment PIN_K18 -to RAM_LED_6
+set_location_assignment PIN_K19 -to RAM_LED_7
+set_location_assignment PIN_K21 -to RAM_LED_8
+set_location_assignment PIN_D25 -to RegA_1
+set_location_assignment PIN_J22 -to RegA_2
+set_location_assignment PIN_E26 -to RegA_3
+set_location_assignment PIN_E25 -to RegA_4
+set_location_assignment PIN_F24 -to RegA_5
+set_location_assignment PIN_F23 -to RegA_6
+set_location_assignment PIN_J21 -to RegA_7
+set_location_assignment PIN_J20 -to RegA_8
+set_location_assignment PIN_N18 -to RegB_1
+set_location_assignment PIN_P18 -to RegB_2
+set_location_assignment PIN_G23 -to RegB_3
+set_location_assignment PIN_G24 -to RegB_4
+set_location_assignment PIN_K22 -to RegB_5
+set_location_assignment PIN_G25 -to RegB_6
+set_location_assignment PIN_H23 -to RegB_7
+set_location_assignment PIN_H24 -to RegB_8
+set_location_assignment PIN_W25 -to RUN_LED
+set_location_assignment PIN_W23 -to Substract
+set_location_assignment PIN_R20 -to ADDR_1
+set_location_assignment PIN_AF22 -to OUT_2
+set_location_assignment PIN_W19 -to OUT_3
+set_location_assignment PIN_V18 -to OUT_4
+set_location_assignment PIN_U18 -to OUT_5
+set_location_assignment PIN_U17 -to OUT_6
+set_location_assignment PIN_AA20 -to OUT_7
+set_location_assignment PIN_Y18 -to OUT_8
+set_location_assignment PIN_AE22 -to OUT_1
+set_location_assignment PIN_W26 -to RAM_PROG_CLOCK
+set_location_assignment PIN_AE14 -to CLR_RAM
+# CTRL_DIS was added to the schematic in Nov 2024 and never had a pin; LEDR[0] was unused.
+set_location_assignment PIN_AE23 -to CTRL_DIS

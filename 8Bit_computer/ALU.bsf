@@ -22,7 +22,7 @@ applicable agreement for further details.
 (symbol
 	(rect 16 16 160 368)
 	(text "ALU" (rect 5 0 29 14)(font "Arial" (font_size 8)))
-	(text "inst" (rect 8 336 25 348)(font "Arial" ))
+	(text "inst" (rect 8 352 25 364)(font "Arial" ))
 	(port
 		(pt 0 32)
 		(input)
@@ -275,7 +275,21 @@ applicable agreement for further details.
 		(text "IsZero" (rect 87 299 123 313)(font "Arial" (font_size 8)))
 		(line (pt 144 304)(pt 128 304))
 	)
+	(port
+		(pt 144 320)
+		(input)
+		(text "MD_DIV" (rect 0 0 42 14)(font "Arial" (font_size 8)))
+		(text "MD_DIV" (rect 81 315 123 329)(font "Arial" (font_size 8)))
+		(line (pt 144 320)(pt 128 320))
+	)
+	(port
+		(pt 144 336)
+		(input)
+		(text "MD_MUL" (rect 0 0 42 14)(font "Arial" (font_size 8)))
+		(text "MD_MUL" (rect 81 331 123 345)(font "Arial" (font_size 8)))
+		(line (pt 144 336)(pt 128 336))
+	)
 	(drawing
-		(rectangle (rect 16 16 128 336))
+		(rectangle (rect 16 16 128 352))
 	)
 )

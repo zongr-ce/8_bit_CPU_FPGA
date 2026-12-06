@@ -20,9 +20,9 @@ applicable agreement for further details.
 */
 (header "symbol" (version "1.2"))
 (symbol
-	(rect 16 16 184 208)
+	(rect 16 16 184 256)
 	(text "Op_Code" (rect 5 0 58 14)(font "Arial" (font_size 8)))
-	(text "inst" (rect 8 176 25 188)(font "Arial" ))
+	(text "inst" (rect 8 224 25 236)(font "Arial" ))
 	(port
 		(pt 0 32)
 		(input)
@@ -114,7 +114,28 @@ applicable agreement for further details.
 		(text "HLT_instruction" (rect 59 155 147 169)(font "Arial" (font_size 8)))
 		(line (pt 168 160)(pt 152 160))
 	)
+	(port
+		(pt 168 176)
+		(output)
+		(text "MUL_instruction" (rect 0 0 90 14)(font "Arial" (font_size 8)))
+		(text "MUL_instruction" (rect 57 171 147 185)(font "Arial" (font_size 8)))
+		(line (pt 168 176)(pt 152 176))
+	)
+	(port
+		(pt 168 192)
+		(output)
+		(text "DIV_instruction" (rect 0 0 90 14)(font "Arial" (font_size 8)))
+		(text "DIV_instruction" (rect 57 187 147 201)(font "Arial" (font_size 8)))
+		(line (pt 168 192)(pt 152 192))
+	)
+	(port
+		(pt 168 208)
+		(output)
+		(text "MOD_instruction" (rect 0 0 90 14)(font "Arial" (font_size 8)))
+		(text "MOD_instruction" (rect 57 203 147 217)(font "Arial" (font_size 8)))
+		(line (pt 168 208)(pt 152 208))
+	)
 	(drawing
-		(rectangle (rect 16 16 152 176))
+		(rectangle (rect 16 16 152 224))
 	)
 )

@@ -22,7 +22,7 @@ applicable agreement for further details.
 (symbol
 	(rect 16 16 288 400)
 	(text "ControlUnit" (rect 5 0 66 14)(font "Arial" (font_size 8)))
-	(text "inst" (rect 8 368 25 380)(font "Arial" ))
+	(text "inst" (rect 8 384 25 396)(font "Arial" ))
 	(port
 		(pt 0 32)
 		(input)
@@ -240,7 +240,21 @@ applicable agreement for further details.
 		(text "HLT" (rect 229 331 251 345)(font "Arial" (font_size 8)))
 		(line (pt 272 336)(pt 256 336))
 	)
+	(port
+		(pt 272 352)
+		(output)
+		(text "MD_MUL" (rect 0 0 42 14)(font "Arial" (font_size 8)))
+		(text "MD_MUL" (rect 209 347 251 361)(font "Arial" (font_size 8)))
+		(line (pt 272 352)(pt 256 352))
+	)
+	(port
+		(pt 272 368)
+		(output)
+		(text "MD_DIV" (rect 0 0 42 14)(font "Arial" (font_size 8)))
+		(text "MD_DIV" (rect 209 363 251 377)(font "Arial" (font_size 8)))
+		(line (pt 272 368)(pt 256 368))
+	)
 	(drawing
-		(rectangle (rect 16 16 256 368))
+		(rectangle (rect 16 16 256 384))
 	)
 )
